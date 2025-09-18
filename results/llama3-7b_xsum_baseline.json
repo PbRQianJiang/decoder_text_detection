@@ -1,0 +1,119 @@
+{
+  "model": "llama3-7b",
+  "dataset": "xsum",
+  "generation_config": {
+    "do_sample": true,
+    "temperature": 0.8,
+    "num_beams": 1,
+    "repetition_penalty": 1.0
+  },
+  "n_samples": 8,
+  "results": [
+    {
+      "dataset": "xsum",
+      "prefix": "Welsh Secretary Stephen Crabb was speaking after Friday's final televised debate before the election. \"There's only one party that's in a position to secure an overall majority and that's the",
+      "human_text": "Welsh Secretary Stephen Crabb was speaking after Friday's final televised debate before the election. \"There's only one party that's in a position to secure an overall majority and that's the Welsh Conservatives,\" he told the Sunday Politics Wales show. During the debate, Labour's Owen Smith clashed with Plaid's Leanne Wood. Mr Smith challenged Plaid's Leanne Wood about whether she would vote down an Ed Miliband minority government. The Plaid leader responded by accusing Labour of taking Wales for granted over many decades. Also speaking to Sunday's BBC Wales programme, Mr Smith repeated his call to Ms Wood. \"Hell will freeze over before I vote with the Tories. Leanne Wood hasn't confirmed that she wouldn't vote with the Tories,\" he stated. \"She's the one that's got a question to answer about that not Labour.\" On behalf of Plaid Cymru, Dr Dafydd Trystan said his party's",
+      "ai_generated": "Welsh Secretary Stephen Crabb was speaking after Friday's final televised debate before the election. \"There's only one party that's in a position to secure an overall majority and that's the Conservative Party,\" he said. He said the party's manifesto had been \"well-received\" by the public and that voters should \"have confidence\" in its ability to deliver on its promises. But Labour's Shadow Chancellor John McDonnell dismissed Mr Crabb's claim, saying: \"The only party that's going to get a majority is the Labour Party, and we're going to make sure that we do that.\" Mr McDonnell said Labour's policies, including its plans to increase corporation tax and introduce a \"wealth tax\", were more popular with the public than the Conservatives'. He also accused the Conservatives of having a \"dodgy\" manifesto, saying that their promises to increase NHS funding and reduce waiting times were \"unfunded\" and",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "llama3-7b"
+    },
+    {
+      "dataset": "xsum",
+      "prefix": "Ms Tiffney, 43, was last seen leaving her home in Edinburgh's Dean Village in May 2002. The remains were found by a cyclist in an area off the A198, near",
+      "human_text": "Ms Tiffney, 43, was last seen leaving her home in Edinburgh's Dean Village in May 2002. The remains were found by a cyclist in an area off the A198, near the entrance to Gosford House in Longniddry on Sunday evening. A murder charge against Ms Tiffney's son Sean Flynn was found not proven at the High Court in Perth in 2005. Police said her death remained a murder investigation and that detectives would continue to liaise with the Crown Office and procurator fiscal service. Police Scotland said there was no reason to speak to Mr Flynn at this stage. They said the area, about eight metres from the roadside, where Ms Tiffney was found had not been searched before. Det Ch Insp Keith Hardie, of Police Scotland, said: \"Now that we have identified these remains, our thoughts are once again with Louise's family, who have had to wait 15 years for this news.",
+      "ai_generated": "Ms Tiffney, 43, was last seen leaving her home in Edinburgh's Dean Village in May 2002. The remains were found by a cyclist in an area off the A198, near the town of North Berwick, East Lothian, on Wednesday. The police are investigating the discovery and have appealed for anyone with information to come forward. Detective Chief Inspector Kenny MacPherson, who is leading the inquiry, said: \"The discovery of human remains in East Lothian is a significant development in the investigation into the disappearance of Ms Tiffney. \"We are working to establish the identity of the remains and how they came to be in the location where they were found. \"We are keen to hear from anyone who may have information that could assist our investigation, including anyone who may have seen or heard anything suspicious in the area around the time of Ms Tiffney's disappearance.\" Ms Tiffney was reported missing by her",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "llama3-7b"
+    },
+    {
+      "dataset": "xsum",
+      "prefix": "Media playback is not supported on this device Wales lost their EuroHockey Championship II final to Scotland, but both teams have reached the A Division. Clements says doing so has",
+      "human_text": "Media playback is not supported on this device Wales lost their EuroHockey Championship II final to Scotland, but both teams have reached the A Division. Clements says doing so has been a \"challenge\" on a limited budget, but feels it will bring benefits. \"I'm over the moon for the players and staff. It's a huge achievement,\" Clements told BBC Wales Sport. \"It puts us on a different level and exposes us to a different level of competition that will hopefully drive performances up.\" The Wales women's side narrowly missed promotion to the top tier, following their 2-1 defeat by Russia in Friday's EuroHockey Championship semi-final. But Clements was pleased with their performances and with the number of fans who came to watch the Cardiff tournament. Media playback is not supported on this device \"I'm a big believer in the inspiration our athletes and staff provide as role models,\"",
+      "ai_generated": "Media playback is not supported on this device Wales lost their EuroHockey Championship II final to Scotland, but both teams have reached the A Division. Clements says doing so has been a \"dream come true\". \"I'm so proud of every single one of the girls,\" she added. \"We've worked so hard over the past two years and to achieve this is an amazing feeling.\" Wales were promoted to the A Division for the first time in 2017, and have maintained their top-flight status since then. They will now compete against the top teams in Europe in the A Division at the 2023 EuroHockey Championship in Mönchengladbach, Germany. Scotland have also been promoted to the A Division, where they will face some of the best teams in Europe. Wales have also won the Women's EuroHockey Championship III title, which is a tournament for the third-tier teams. The team has",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "llama3-7b"
+    },
+    {
+      "dataset": "xsum",
+      "prefix": "De Kock hit four sixes in a brilliant 135 and Amla made 127 as the hosts reached their target of 319 with 22 balls to spare at Centurion. Joe Root",
+      "human_text": "De Kock hit four sixes in a brilliant 135 and Amla made 127 as the hosts reached their target of 319 with 22 balls to spare at Centurion. Joe Root hit five sixes in 125 - his highest one-day international score - but England's 318-8 proved inadequate. England lead the series 2-1 with two matches to play. Coming together at 36-1 after Jason Roy was run out for 20, Root shared stands of 125 with Alex Hales (65 off 73) and 82 with Ben Stokes (53 off 37). Hales and Root played sensibly to bring up their fifties in the 23rd over but Hales, who made 99 in the second ODI, got out when he hooked Kagiso Rabada straight to Morne Morkel on the fine leg boundary. In-form Jos Buttler was promoted to",
+      "ai_generated": "De Kock hit four sixes in a brilliant 135 and Amla made 127 as the hosts reached their target of 319 with 22 balls to spare at Centurion. Joe Root's 113 was not enough to prevent England from losing by 139 runs at the Wanderers. Amla and De Kock shared a 185-run stand for the second wicket to lay the foundations for South Africa's victory. De Kock, who made his 10th ODI century, was particularly dominant, hitting 11 fours and four sixes in his 121-ball innings. England's bowlers struggled to contain the South African batsmen, with only Chris Woakes (2-55) and Adil Rashid (2-64) managing to take two wickets each. Root's century was a bright spot for England, but it was not enough to prevent a heavy defeat. South Africa's victory was their",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "llama3-7b"
+    },
+    {
+      "dataset": "xsum",
+      "prefix": "The Labour leader has outlined his party's business manifesto, which includes a promise to \"return Britain to a leadership role\" in Brussels. The PM has pledged an in/out referendum by",
+      "human_text": "The Labour leader has outlined his party's business manifesto, which includes a promise to \"return Britain to a leadership role\" in Brussels. The PM has pledged an in/out referendum by the end of 2017, while the Lib Dems are \"unambiguous\" in their EU support. Meanwhile, some firms criticised the use of their quotes in a Labour advert. Mr Miliband used the first official day of election campaigning to unveil his party's Better Plan for Business during a speech at Bloomberg's European headquarters in London. 'Over-stepped the mark' To reinforce Labour's business message, the party also took out a full-page advertisement in the Financial Times, setting out its determination to \"put the interests of Britain and British business first rather than risk an EU exit\". But a spokesman for Siemens said Labour had \"over-stepped the mark\" by quoting its chief executive, Juergen Maier, in",
+      "ai_generated": "The Labour leader has outlined his party's business manifesto, which includes a promise to \"return Britain to a leadership role\" in Brussels. The PM has pledged an in/out referendum by the end of 2017. The leader of the opposition has also called for a \"national debate\" on the UK's role in the EU. The Labour leader has also set out his vision for the UK's economic future, including a promise to invest in infrastructure and to create a new \"industrial strategy\". He has also called for a \"fairer and more progressive\" tax system. Labour's business manifesto, which was published on Monday, also includes a promise to \"promote British business\" and to \"support small and medium-sized enterprises\" (SMEs). The party has also pledged to \"protect and promote\" the UK's \"world-class universities\" and to \"invest in science and research\". The Labour leader has also called",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "llama3-7b"
+    },
+    {
+      "dataset": "xsum",
+      "prefix": "Local authorities can apply for funds to support weekly collections, as well as for initiatives offering residents reward vouchers for recycling rubbish. Communities Secretary Eric Pickles, who announced the scheme",
+      "human_text": "Local authorities can apply for funds to support weekly collections, as well as for initiatives offering residents reward vouchers for recycling rubbish. Communities Secretary Eric Pickles, who announced the scheme last autumn, calls weekly bin collections a \"basic right\". But Labour's Hilary Benn says the funding would be better spent on children's centres and elderly care. Mr Pickles scrapped guidance telling councils to introduce fortnightly collections in a bid to reverse a trend developed under Labour. He will say later that rubbish collections are the \"most visible service\" paid for through council tax. \"Labour's barmy bin rules have made putting out your rubbish more complicated than solving a Rubik's cube,\" he will say. \"The public are fed up of all the bin dos and bin don'ts. They just want a simple service.\" The government scheme will make funding available for facilities with technology that sorts waste after it has been picked up, preventing families having to",
+      "ai_generated": "Local authorities can apply for funds to support weekly collections, as well as for initiatives offering residents reward vouchers for recycling rubbish. Communities Secretary Eric Pickles, who announced the scheme, said: \"We want to encourage local authorities to work with residents to reduce waste and increase recycling rates. \"By offering funding for innovative initiatives and rewarding residents for their efforts, we can make recycling more accessible and appealing. This is all part of our long-term plan to make Britain a cleaner, greener and more prosperous country.\" The funding is part of the government's £200m waste reduction and recycling programme, which aims to reduce waste sent to landfill sites and increase recycling rates across the country. Local authorities can apply for funding by submitting an application to the Department for Communities and Local Government (DCLG) by the end of March. The DCLG will then assess the applications and award funding to the most promising projects. The government",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "llama3-7b"
+    },
+    {
+      "dataset": "xsum",
+      "prefix": "I feel like I'm playing well right now and can't wait for the second week. I'll be back on Centre Court on Monday but before the action starts again, I",
+      "human_text": "I feel like I'm playing well right now and can't wait for the second week. I'll be back on Centre Court on Monday but before the action starts again, I thought I'd use this column to answer some of the questions you sent using Twitter and Facebook. Q) What did Seppi say to you to make you laugh at the end? (John Parsons) I didn't really hear exactly what he said, but he said it and then laughed, so I laughed as well. Q) Does Ivo Karlovic have the best serve and how do you prepare for facing it? (Alan Bingle) He has one of the best for sure. It's difficult to pick who has the best. To prepare for it I usually have my coach or whoever it is I'm hitting with stand",
+      "ai_generated": "I feel like I'm playing well right now and can't wait for the second week. I'll be back on Centre Court on Monday but before the action starts again, I'll be taking part in a practice session with the other top players. It's always good to get some practice in and work on a few things before the tournament starts again. I've been working on my serve and I'm feeling pretty good with it right now. I'm also working on my footwork and trying to be more consistent with my groundstrokes. It's all about fine-tuning and making sure I'm ready for the second week. I'm feeling confident and I'm excited to see what the rest of the tournament holds. Read more: [www.tennis.com](http://www.tennis.com) #Tennis #Wimbledon #GrandSlam #TennisNews #Sports I feel like I'm playing well right",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "llama3-7b"
+    },
+    {
+      "dataset": "xsum",
+      "prefix": "The leak happened at the Worthy Farm site in Somerset in June 2014 and damaged water quality and killed fish. Founder Michael Eavis, who was at Yeovil Magistrates' Court, said",
+      "human_text": "The leak happened at the Worthy Farm site in Somerset in June 2014 and damaged water quality and killed fish. Founder Michael Eavis, who was at Yeovil Magistrates' Court, said the sewage was in a £100,000 slurry tank. The Glastonbury Festival is one of the UK's biggest music events, with some 175,000 people attending each year. During the hearing, the judge was told that 42 fish were killed by the sewage after a \"large quantity\" of sewage filtered into Whitelake River. Sensors in the stream alerted the Environment Agency to increased ammonia levels. The court was told fish - including protected brown trout - died as a result. Glastonbury Festival 2014 admitted the single charge against it. Prosecuting, Kieran Martyn said: \"The impact was extensive... It extended for at least 4km downstream.\" Representing the festival, Kerry Gwyther, said the leak in the tank",
+      "ai_generated": "The leak happened at the Worthy Farm site in Somerset in June 2014 and damaged water quality and killed fish. Founder Michael Eavis, who was at Yeovil Magistrates' Court, said the company had \"learned a lot\" from the incident and had made improvements to its systems. The company was fined £120,000 and ordered to pay £30,000 costs. Worthy Farm, which is also known as Pilton Farm, is the site of the Glastonbury Festival, which attracts hundreds of thousands of music fans each year. The festival's founder, Michael Eavis, was at Yeovil Magistrates' Court to hear the outcome of the case. The Environment Agency (EA) brought the prosecution against Worthy Farm Ltd, which admitted the charges of causing or knowingly permitting pollution of controlled waters. The court heard that the leak happened during a period of heavy rainfall in June 2014, and that it",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "llama3-7b"
+    }
+  ],
+  "status": "completed",
+  "last_updated": "2025-09-17 17:44:15.979932"
+}

@@ -1,0 +1,30 @@
+Command: cd '/home/xiuying.chen/qian_jiang/decoder_text_detection/src/generation' && python model_inference.py         --model llama3-7b         --dataset writing         --n_samples 125         --batch_size 64         --cache_dir '/mnt/data/users/qian_jiang/models'         --data_dir '../../data/prompts'         --output_dir '../../results'         --exp_name llama3-7b_writing_baseline         --do_sample --temperature 0.8 --repetition_penalty 1.0
+Started at: 17 سبت, 2025 +04 05:44:28 م
+Project root: /home/xiuying.chen/qian_jiang/decoder_text_detection
+Working directory: /home/xiuying.chen/qian_jiang/decoder_text_detection
+----------------------------------------
+Prompt file not found: ../../data/prompts/writing_prompts.json
+Generating prompts...
+Loading WritingPrompts dataset...
+Warning: Could not load WritingPrompts dataset: Dataset 'writingprompts' doesn't exist on the Hub or cannot be accessed.
+Using CNN/DailyMail as alternative...
+Generating train split:   0%|          | 0/287113 [00:00<?, ? examples/s]Generating train split:   3%|▎         | 8000/287113 [00:00<00:03, 73313.05 examples/s]Generating train split:   7%|▋         | 19000/287113 [00:00<00:02, 91065.93 examples/s]Generating train split:  10%|█         | 30000/287113 [00:00<00:02, 95084.95 examples/s]Generating train split:  15%|█▍        | 42000/287113 [00:00<00:02, 98222.32 examples/s]Generating train split:  19%|█▉        | 54000/287113 [00:00<00:02, 101759.37 examples/s]Generating train split:  23%|██▎       | 66000/287113 [00:00<00:02, 103625.24 examples/s]Generating train split:  27%|██▋       | 78000/287113 [00:00<00:01, 106690.40 examples/s]Generating train split:  31%|███▏      | 90000/287113 [00:00<00:01, 107014.69 examples/s]Generating train split:  36%|███▌      | 102705/287113 [00:00<00:01, 109731.12 examples/s]Generating train split:  41%|████      | 116705/287113 [00:01<00:01, 115907.05 examples/s]Generating train split:  46%|████▌     | 130705/287113 [00:01<00:01, 119841.95 examples/s]Generating train split:  50%|█████     | 144705/287113 [00:01<00:01, 124502.48 examples/s]Generating train split:  55%|█████▌    | 158705/287113 [00:01<00:01, 126316.17 examples/s]Generating train split:  60%|██████    | 172705/287113 [00:01<00:00, 127830.32 examples/s]Generating train split:  65%|██████▌   | 187705/287113 [00:01<00:00, 130530.61 examples/s]Generating train split:  70%|███████   | 202409/287113 [00:01<00:00, 131615.75 examples/s]Generating train split:  75%|███████▌  | 216409/287113 [00:01<00:00, 130601.37 examples/s]Generating train split:  82%|████████▏ | 236409/287113 [00:02<00:00, 127959.08 examples/s]Generating train split:  87%|████████▋ | 250409/287113 [00:02<00:00, 126853.06 examples/s]Generating train split:  94%|█████████▍| 269409/287113 [00:02<00:00, 124696.30 examples/s]Generating train split:  98%|█████████▊| 282409/287113 [00:02<00:00, 124527.45 examples/s]Generating train split: 100%|██████████| 287113/287113 [00:02<00:00, 118041.96 examples/s]
+Generating validation split:   0%|          | 0/13368 [00:00<?, ? examples/s]Generating validation split:  97%|█████████▋| 13000/13368 [00:00<00:00, 119265.57 examples/s]Generating validation split: 100%|██████████| 13368/13368 [00:00<00:00, 118036.49 examples/s]
+Generating test split:   0%|          | 0/11490 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 11490/11490 [00:00<00:00, 128002.15 examples/s]
+Loading model: llama3-7b
+Loading from HuggingFace: meta-llama/Meta-Llama-3-8B-Instruct
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:03<00:09,  3.31s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.19s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:06<00:01,  1.91s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.32s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.68s/it]
+Model loaded successfully on cuda
+Processing 116 samples from writing
+Incremental saves every 100 samples to: ../../results/llama3-7b_writing_baseline.json
+Using batch size: 64
+Using batch size: 64
+Generating texts (batches):   0%|          | 0/2 [00:00<?, ?it/s]Generating texts (batches):  50%|█████     | 1/2 [00:07<00:07,  7.38s/it]Generating texts (batches): 100%|██████████| 2/2 [00:13<00:00,  6.70s/it]Generating texts (batches): 100%|██████████| 2/2 [00:13<00:00,  6.80s/it]
+Results saved to ../../results/llama3-7b_writing_baseline.json
+Generated 116 samples
+Average human text length: 148.1 words
+Average AI generated length: 148.1 words
+----------------------------------------
+Finished at: 17 سبت, 2025 +04 05:45:19 م
+Exit status: 0
+SUCCESS: Experiment completed successfully

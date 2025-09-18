@@ -1,0 +1,26 @@
+# 模型配置文件
+models:
+  llama3-7b:
+    name: "meta-llama/Meta-Llama-3-8B-Instruct"
+    type: "causal-lm"
+    use_flash_attention: true
+    
+  mixtral-8x7b:
+    name: "mistralai/Mixtral-8x7B-Instruct-v0.1"
+    type: "causal-lm"
+    use_flash_attention: true
+    
+  falcon-7b:
+    name: "tiiuae/falcon-7b-instruct"
+    type: "causal-lm"
+    trust_remote_code: true
+    
+  qwen3-8b:
+    name: "Qwen/Qwen2.5-7B-Instruct"
+    type: "causal-lm"
+    trust_remote_code: true
+
+# 缓存配置
+cache:
+  models_dir: "/mnt/data/users/qian_jiang/models"
+  datasets_dir: "/mnt/data/users/qian_jiang/cache"

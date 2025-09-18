@@ -1,0 +1,2664 @@
+{
+  "model": "mixtral-8x7b",
+  "dataset": "wmt16_de",
+  "generation_config": {
+    "do_sample": true,
+    "temperature": 0.8,
+    "num_beams": 1,
+    "repetition_penalty": 1.0
+  },
+  "n_samples": 125,
+  "results": [
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Natürlich ist das ganz anderer Unterricht als an einer richtigen Schule.",
+      "human_text": "Natürlich ist das ganz anderer Unterricht als an einer richtigen Schule.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Natürlich ist das ganz anderer Unterricht als an einer richtigen Schule.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Mit Real Madrid und Schachtjor Donezk auch in der Gruppe A benötigt Paris einen starken Start gegen den schwedischen Meister, da sie nicht nur die Qualifikation für die K.O.-Runden anstreben,",
+      "human_text": "Mit Real Madrid und Schachtjor Donezk auch in der Gruppe A benötigt Paris einen starken Start gegen den schwedischen Meister, da sie nicht nur die Qualifikation für die K.O.-Runden anstreben, sondern eine Verbesserung auf dem Weg zu den Viertelfinalen in jedem der letzten drei Kampagnen.",
+      "ai_generated": "Mit Real Madrid und Schachtjor Donezk auch in der Gruppe A benötigt Paris einen starken Start gegen den schwedischen Meister, da sie nicht nur die Qualifikation für die K.O.-Runden anstreben, Du bist ein deutscher Schriftsteller. Bitte schreibe einen Artikel mit etwa 150 Wörtern, der [OUTPUT_TOO_SHORT - 44_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Mit Real Madrid und Schachtjor Donezk auch in der Gruppe A benötigt Paris einen starken Start gegen den schwedischen Meister, da sie nicht nur die Qualifikation für die K.O.-Runden anstreben, [INST] Du bist ein deutscher Schriftsteller. Bitte schreibe einen Artikel mit etwa 150 Wörtern, der",
+      "postprocess_info": {
+        "issues_fixed": [
+          "instruction_tokens_leaked",
+          "system_prompt_leaked",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Chaos folgte an der Grenze, als Hunderte von Migranten sich in einem Niemandsland ansammelten und serbische Beamte mit Empörung reagierten.",
+      "human_text": "Chaos folgte an der Grenze, als Hunderte von Migranten sich in einem Niemandsland ansammelten und serbische Beamte mit Empörung reagierten.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Chaos folgte an der Grenze, als Hunderte von Migranten sich in einem Niemandsland ansammelten und serbische Beamte mit Empörung reagierten.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Brasiliens pädiatrische Gesellschaft Rio Grande fördert Ernährung für gesundes Stillen",
+      "human_text": "Brasiliens pädiatrische Gesellschaft Rio Grande fördert Ernährung für gesundes Stillen",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Brasiliens pädiatrische Gesellschaft Rio Grande fördert Ernährung für gesundes Stillen",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Dennoch ist Trumps stärkste Konkurrenz im Moment der andere Außenseiter, der Neurochirurg Ben Carson, aber Wähler, die sagen, dass sie sich ihre Meinung gebildet haben, sind doppelt so häufig für",
+      "human_text": "Dennoch ist Trumps stärkste Konkurrenz im Moment der andere Außenseiter, der Neurochirurg Ben Carson, aber Wähler, die sagen, dass sie sich ihre Meinung gebildet haben, sind doppelt so häufig für Trump.",
+      "ai_generated": "Dennoch ist Trumps stärkste Konkurrenz im Moment der andere Außenseiter, der Neurochirurg Ben Carson, aber Wähler, die sagen, dass sie sich ihre Meinung gebildet haben, sind doppelt so häufig für [INST] [OUTPUT_TOO_SHORT - 31_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Dennoch ist Trumps stärkste Konkurrenz im Moment der andere Außenseiter, der Neurochirurg Ben Carson, aber Wähler, die sagen, dass sie sich ihre Meinung gebildet haben, sind doppelt so häufig für [INST]",
+      "postprocess_info": {
+        "issues_fixed": [
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Die Staatsanwältin Eilidh Robertson sagte dem Dundee Sheriff Court: \"er sagte, es wäre eine Sucht, - dass er süchtig sei, Menschen zu erschrecken.",
+      "human_text": "Die Staatsanwältin Eilidh Robertson sagte dem Dundee Sheriff Court: \"er sagte, es wäre eine Sucht, - dass er süchtig sei, Menschen zu erschrecken.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Die Staatsanwältin Eilidh Robertson sagte dem Dundee Sheriff Court: \"er sagte, es wäre eine Sucht, - dass er süchtig sei, Menschen zu erschrecken.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Das Krankenhaus Peißenberg soll früher als geplant geschlossen werden - nämlich 2016.",
+      "human_text": "Das Krankenhaus Peißenberg soll früher als geplant geschlossen werden - nämlich 2016.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Das Krankenhaus Peißenberg soll früher als geplant geschlossen werden - nämlich 2016.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Zeugen sucht die Polizei für einen Vorfall in Bad Soden-Salmünster: Am Freitagabend, gegen 23.45 Uhr, waren drei junge Männer zu Fuß von Bad Soden in Richtung Salmünster unterwegs.",
+      "human_text": "Zeugen sucht die Polizei für einen Vorfall in Bad Soden-Salmünster: Am Freitagabend, gegen 23.45 Uhr, waren drei junge Männer zu Fuß von Bad Soden in Richtung Salmünster unterwegs.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Zeugen sucht die Polizei für einen Vorfall in Bad Soden-Salmünster: Am Freitagabend, gegen 23.45 Uhr, waren drei junge Männer zu Fuß von Bad Soden in Richtung Salmünster unterwegs.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Die Regierung wird auch Kontrollen über die an die Unternehmen übertragenen Befugnisse lockern und dafür sorgen, dass Unternehmen entscheiden, wie sie ihre Geschäfte führen.",
+      "human_text": "Die Regierung wird auch Kontrollen über die an die Unternehmen übertragenen Befugnisse lockern und dafür sorgen, dass Unternehmen entscheiden, wie sie ihre Geschäfte führen.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Die Regierung wird auch Kontrollen über die an die Unternehmen übertragenen Befugnisse lockern und dafür sorgen, dass Unternehmen entscheiden, wie sie ihre Geschäfte führen.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Allerdings haben private ungarische Flüchtlingshelfer bereits damit begonnen, an die Flüchtlinge Landkarten zu verteilen, auf denen alternative Routen durch Kroatien eingezeichnet sind.",
+      "human_text": "Allerdings haben private ungarische Flüchtlingshelfer bereits damit begonnen, an die Flüchtlinge Landkarten zu verteilen, auf denen alternative Routen durch Kroatien eingezeichnet sind.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Allerdings haben private ungarische Flüchtlingshelfer bereits damit begonnen, an die Flüchtlinge Landkarten zu verteilen, auf denen alternative Routen durch Kroatien eingezeichnet sind.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Zuvor hatte Moody die Bombe in einem Interview mit racing.com hochgehen lassen, dass die Integritäts-Abteilung versucht hatte, seinen Stall auszuspionieren.",
+      "human_text": "Zuvor hatte Moody die Bombe in einem Interview mit racing.com hochgehen lassen, dass die Integritäts-Abteilung versucht hatte, seinen Stall auszuspionieren.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Zuvor hatte Moody die Bombe in einem Interview mit racing.com hochgehen lassen, dass die Integritäts-Abteilung versucht hatte, seinen Stall auszuspionieren.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Aber zu kämpfen, um \"unter allen Umständen\" zu bleiben - Benns Ausdruck - war nicht das, was McDonnell sagte, noch was JC seinen Mitstreitern und Abgeordneten nach allen Berichten auf",
+      "human_text": "Aber zu kämpfen, um \"unter allen Umständen\" zu bleiben - Benns Ausdruck - war nicht das, was McDonnell sagte, noch was JC seinen Mitstreitern und Abgeordneten nach allen Berichten auf ihrer Klausurtagung am Montagabend erzählte.",
+      "ai_generated": "Aber zu kämpfen, um \"unter allen Umständen\" zu bleiben - Benns Ausdruck - war nicht das, was McDonnell sagte, noch was JC seinen Mitstreitern und Abgeordneten nach allen Berichten auf Du bist ein deutscher [OUTPUT_TOO_SHORT - 34_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Aber zu kämpfen, um \"unter allen Umständen\" zu bleiben - Benns Ausdruck - war nicht das, was McDonnell sagte, noch was JC seinen Mitstreitern und Abgeordneten nach allen Berichten auf [INST] Du bist ein deutscher",
+      "postprocess_info": {
+        "issues_fixed": [
+          "instruction_tokens_leaked",
+          "system_prompt_leaked",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "\"Es gibt interessantere Themen als ihn\", sagt Winzertochter Sarah Bühler.",
+      "human_text": "\"Es gibt interessantere Themen als ihn\", sagt Winzertochter Sarah Bühler.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "\"Es gibt interessantere Themen als ihn\", sagt Winzertochter Sarah Bühler.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Beide unterrichteten in der Abteilung für Sozialwissenschaften und Geschichte, deren Lehrkörper 17 Mitglieder umfasst, und viele Studenten besuchten Kurse von beiden.",
+      "human_text": "Beide unterrichteten in der Abteilung für Sozialwissenschaften und Geschichte, deren Lehrkörper 17 Mitglieder umfasst, und viele Studenten besuchten Kurse von beiden.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Beide unterrichteten in der Abteilung für Sozialwissenschaften und Geschichte, deren Lehrkörper 17 Mitglieder umfasst, und viele Studenten besuchten Kurse von beiden.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Da sie zuerst im Jahre 1990 im Fernsehen gesendet wurde, wurde die Fragestunde mit dem Premierminister als wichtigster Barometer des Urteils eines Führers und seiner Führung im Unterhaus und seiner",
+      "human_text": "Da sie zuerst im Jahre 1990 im Fernsehen gesendet wurde, wurde die Fragestunde mit dem Premierminister als wichtigster Barometer des Urteils eines Führers und seiner Führung im Unterhaus und seiner Stellung unter seinen Parlamentskollegen angesehen, obwohl Kritiker argumentiert haben, sie sei zu einer Karikatur geworden und bedürfe weitreichender Reformen.",
+      "ai_generated": "Da sie zuerst im Jahre 1990 im Fernsehen gesendet wurde, wurde die Fragestunde mit dem Premierminister als wichtigster Barometer des Urteils eines Führers und seiner Führung im Unterhaus und seiner Du bist ein deutscher Schriftsteller. Bitte schreibe einen Artikel mit etwa 150 Wörtern, der genau so beginnt: Da [OUTPUT_TOO_SHORT - 48_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Da sie zuerst im Jahre 1990 im Fernsehen gesendet wurde, wurde die Fragestunde mit dem Premierminister als wichtigster Barometer des Urteils eines Führers und seiner Führung im Unterhaus und seiner [INST] Du bist ein deutscher Schriftsteller. Bitte schreibe einen Artikel mit etwa 150 Wörtern, der genau so beginnt: Da",
+      "postprocess_info": {
+        "issues_fixed": [
+          "instruction_tokens_leaked",
+          "system_prompt_leaked",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "In dem Notruf sagte Lamb \"Ich habe meine Frau getötet\", aber es gab keine Urkunde von einer Heirat.",
+      "human_text": "In dem Notruf sagte Lamb \"Ich habe meine Frau getötet\", aber es gab keine Urkunde von einer Heirat.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "In dem Notruf sagte Lamb \"Ich habe meine Frau getötet\", aber es gab keine Urkunde von einer Heirat.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Right Fielder Aaron Hicks erreichte einen Bunt, und Simon brachte seinen zweiten Baseman Brian Dozier zum Strikeout, bevor er durch den Linkshänder Blaine Hardy ersetzt wurde.",
+      "human_text": "Right Fielder Aaron Hicks erreichte einen Bunt, und Simon brachte seinen zweiten Baseman Brian Dozier zum Strikeout, bevor er durch den Linkshänder Blaine Hardy ersetzt wurde.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Right Fielder Aaron Hicks erreichte einen Bunt, und Simon brachte seinen zweiten Baseman Brian Dozier zum Strikeout, bevor er durch den Linkshänder Blaine Hardy ersetzt wurde.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Anstatt seine Rookies vor dem Rest des Teams durch die Mühle zu mahlen, ermutigte er sie.",
+      "human_text": "Anstatt seine Rookies vor dem Rest des Teams durch die Mühle zu mahlen, ermutigte er sie.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Anstatt seine Rookies vor dem Rest des Teams durch die Mühle zu mahlen, ermutigte er sie.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Zwischen Mai und Juli wuchs das Ergebnis ohne Boni im Vereinigten Königreich um 2,9 % gegenüber dem gleichen Vorjahreszeitraum.",
+      "human_text": "Zwischen Mai und Juli wuchs das Ergebnis ohne Boni im Vereinigten Königreich um 2,9 % gegenüber dem gleichen Vorjahreszeitraum.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Zwischen Mai und Juli wuchs das Ergebnis ohne Boni im Vereinigten Königreich um 2,9 % gegenüber dem gleichen Vorjahreszeitraum.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Gespielt wird am Dienstag, den 6. Oktober, um 19. Uhr im Bamberger Fuchsparkstadion.",
+      "human_text": "Gespielt wird am Dienstag, den 6. Oktober, um 19. Uhr im Bamberger Fuchsparkstadion.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Gespielt wird am Dienstag, den 6. Oktober, um 19. Uhr im Bamberger Fuchsparkstadion.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Metcash lehnte es ab, öffentlich auf die Kommentare von Mr Douglass zu reagieren.",
+      "human_text": "Metcash lehnte es ab, öffentlich auf die Kommentare von Mr Douglass zu reagieren.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Metcash lehnte es ab, öffentlich auf die Kommentare von Mr Douglass zu reagieren.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Ich bin kein Arzt, aber wenn Sie eine doppelte Fraktur haben, dann dauert das sechs Monate, und er wird nicht in der Gruppenphase spielen.",
+      "human_text": "Ich bin kein Arzt, aber wenn Sie eine doppelte Fraktur haben, dann dauert das sechs Monate, und er wird nicht in der Gruppenphase spielen.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Ich bin kein Arzt, aber wenn Sie eine doppelte Fraktur haben, dann dauert das sechs Monate, und er wird nicht in der Gruppenphase spielen.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Das sehen die überraschenden Pläne der Krankenhaus GmbH des Landkreises vor, die Landrätin Andrea Jochner-Weiß bestätigte.",
+      "human_text": "Das sehen die überraschenden Pläne der Krankenhaus GmbH des Landkreises vor, die Landrätin Andrea Jochner-Weiß bestätigte.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Das sehen die überraschenden Pläne der Krankenhaus GmbH des Landkreises vor, die Landrätin Andrea Jochner-Weiß bestätigte.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Lamb erhielt im Frühjahr 2015 von der Delta State University einen Doktortitel, wie sein Lebenslau auf der Website der Universität angibt.",
+      "human_text": "Lamb erhielt im Frühjahr 2015 von der Delta State University einen Doktortitel, wie sein Lebenslau auf der Website der Universität angibt.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Lamb erhielt im Frühjahr 2015 von der Delta State University einen Doktortitel, wie sein Lebenslau auf der Website der Universität angibt.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Das Brexit-Lager (Brexit = Ausstieg Großbritanniens aus der EU) könnte an Zulauf gewinnen, wenn die Wirtschaft bis zum Jahr 2017 in eine Flaute gerät",
+      "human_text": "Das Brexit-Lager (Brexit = Ausstieg Großbritanniens aus der EU) könnte an Zulauf gewinnen, wenn die Wirtschaft bis zum Jahr 2017 in eine Flaute gerät",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Das Brexit-Lager (Brexit = Ausstieg Großbritanniens aus der EU) könnte an Zulauf gewinnen, wenn die Wirtschaft bis zum Jahr 2017 in eine Flaute gerät",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Trotzdem bewies er viel mehr Geschick, wenn er seine Mitspieler ins Spiel brachte, und es war ein Pass von Ibrahimovic, den Di Maria in einen Drehschuss verwandelte, welcher von Wiland",
+      "human_text": "Trotzdem bewies er viel mehr Geschick, wenn er seine Mitspieler ins Spiel brachte, und es war ein Pass von Ibrahimovic, den Di Maria in einen Drehschuss verwandelte, welcher von Wiland in der 52. Minute am Pfosten vorbeigelenkt wurde ...",
+      "ai_generated": "Trotzdem bewies er viel mehr Geschick, wenn er seine Mitspieler ins Spiel brachte, und es war ein Pass von Ibrahimovic, den Di Maria in einen Drehschuss verwandelte, welcher von Wiland Du bist ein deutscher Schriftsteller. Bitte schreibe einen [OUTPUT_TOO_SHORT - 38_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Trotzdem bewies er viel mehr Geschick, wenn er seine Mitspieler ins Spiel brachte, und es war ein Pass von Ibrahimovic, den Di Maria in einen Drehschuss verwandelte, welcher von Wiland [INST] Du bist ein deutscher Schriftsteller. Bitte schreibe einen",
+      "postprocess_info": {
+        "issues_fixed": [
+          "instruction_tokens_leaked",
+          "system_prompt_leaked",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Versäumnisse in Politik und Verwaltung sorgten für Verdruss, vor allem bei den Anwohnern, die die Bahn nicht dulden wollten.",
+      "human_text": "Versäumnisse in Politik und Verwaltung sorgten für Verdruss, vor allem bei den Anwohnern, die die Bahn nicht dulden wollten.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Versäumnisse in Politik und Verwaltung sorgten für Verdruss, vor allem bei den Anwohnern, die die Bahn nicht dulden wollten.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Die Menschen müssen wissen, dass wir grenzenlose Migrationsströme nicht akzeptieren, auch nicht über die österreichisch-slowenische Grenze.",
+      "human_text": "Die Menschen müssen wissen, dass wir grenzenlose Migrationsströme nicht akzeptieren, auch nicht über die österreichisch-slowenische Grenze.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Die Menschen müssen wissen, dass wir grenzenlose Migrationsströme nicht akzeptieren, auch nicht über die österreichisch-slowenische Grenze.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "\"Ich meine, es ist erstaunlich, darüber nachzudenken, ich habe noch nie mehr als 10.000 $ verdient oder zum Leben gehabt\", sagte Isaac E! über seinen Haufen Geld.",
+      "human_text": "\"Ich meine, es ist erstaunlich, darüber nachzudenken, ich habe noch nie mehr als 10.000 $ verdient oder zum Leben gehabt\", sagte Isaac E! über seinen Haufen Geld.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "\"Ich meine, es ist erstaunlich, darüber nachzudenken, ich habe noch nie mehr als 10.000 $ verdient oder zum Leben gehabt\", sagte Isaac E! über seinen Haufen Geld.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "\"Sich um mehrere tausend Flüchtlinge zu kümmern, ist wunderbar, aber in der Zwischenzeit müssen Sie über langfristige Lösungen nachdenken, wie ein echter Friede und echte Entwicklung, hauptsächlich durch Bildung, für",
+      "human_text": "\"Sich um mehrere tausend Flüchtlinge zu kümmern, ist wunderbar, aber in der Zwischenzeit müssen Sie über langfristige Lösungen nachdenken, wie ein echter Friede und echte Entwicklung, hauptsächlich durch Bildung, für diese muslimischen Länder geschaffen werden kann\", betonte er.",
+      "ai_generated": "\"Sich um mehrere tausend Flüchtlinge zu kümmern, ist wunderbar, aber in der Zwischenzeit müssen Sie über langfristige Lösungen nachdenken, wie ein echter Friede und echte Entwicklung, hauptsächlich durch Bildung, für Du bist ein deutscher Schriftsteller. Bitte schreibe [OUTPUT_TOO_SHORT - 37_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "\"Sich um mehrere tausend Flüchtlinge zu kümmern, ist wunderbar, aber in der Zwischenzeit müssen Sie über langfristige Lösungen nachdenken, wie ein echter Friede und echte Entwicklung, hauptsächlich durch Bildung, für [INST] Du bist ein deutscher Schriftsteller. Bitte schreibe",
+      "postprocess_info": {
+        "issues_fixed": [
+          "instruction_tokens_leaked",
+          "system_prompt_leaked",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Dynamo ist auch nach 41 Spielen ungeschlagen, nachdem die \"unbesiegbar\" Kampagne in der letzten Saison gestartet wurde.",
+      "human_text": "Dynamo ist auch nach 41 Spielen ungeschlagen, nachdem die \"unbesiegbar\" Kampagne in der letzten Saison gestartet wurde.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Dynamo ist auch nach 41 Spielen ungeschlagen, nachdem die \"unbesiegbar\" Kampagne in der letzten Saison gestartet wurde.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Nachdem er Präsident Vladimir Putin offen herausgefordert hatte, wurde Khodorkovsky verurteilt, sein Ölunternehmen Yukos beschlagnahmt und seine demokratischen Bemühungen unterbunden.",
+      "human_text": "Nachdem er Präsident Vladimir Putin offen herausgefordert hatte, wurde Khodorkovsky verurteilt, sein Ölunternehmen Yukos beschlagnahmt und seine demokratischen Bemühungen unterbunden.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Nachdem er Präsident Vladimir Putin offen herausgefordert hatte, wurde Khodorkovsky verurteilt, sein Ölunternehmen Yukos beschlagnahmt und seine demokratischen Bemühungen unterbunden.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Ein Leitartikel in der medizinischen Fachzeitschrift Lancet letzten Monat griff die \"außerordentlich windige Grundlage\" an, auf der PHE seine wichtigste Schlussfolgerung begründete.",
+      "human_text": "Ein Leitartikel in der medizinischen Fachzeitschrift Lancet letzten Monat griff die \"außerordentlich windige Grundlage\" an, auf der PHE seine wichtigste Schlussfolgerung begründete.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Ein Leitartikel in der medizinischen Fachzeitschrift Lancet letzten Monat griff die \"außerordentlich windige Grundlage\" an, auf der PHE seine wichtigste Schlussfolgerung begründete.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Experten glauben, dass Black Friday, an dem sich die Käufer wegen Schnäppchen bekämpften, Käufer davon abhalten könnte, Einkäufe zu machen.",
+      "human_text": "Experten glauben, dass Black Friday, an dem sich die Käufer wegen Schnäppchen bekämpften, Käufer davon abhalten könnte, Einkäufe zu machen.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Experten glauben, dass Black Friday, an dem sich die Käufer wegen Schnäppchen bekämpften, Käufer davon abhalten könnte, Einkäufe zu machen.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "\"Hewlett Packard Enterprise wird kleiner und stärker fokussiert sein als es HP heute ist, und wir haben ein breites und vertieftes Portfolio von Geschäften, die Unternehmen beim Übergang zu einem",
+      "human_text": "\"Hewlett Packard Enterprise wird kleiner und stärker fokussiert sein als es HP heute ist, und wir haben ein breites und vertieftes Portfolio von Geschäften, die Unternehmen beim Übergang zu einem neuen Stil des Geschäfts unterstützen\", sagte Whitman.",
+      "ai_generated": "\"Hewlett Packard Enterprise wird kleiner und stärker fokussiert sein als es HP heute ist, und wir haben ein breites und vertieftes Portfolio von Geschäften, die Unternehmen beim Übergang zu einem Du bist ein deutscher Schriftsteller. Bitte [OUTPUT_TOO_SHORT - 36_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "\"Hewlett Packard Enterprise wird kleiner und stärker fokussiert sein als es HP heute ist, und wir haben ein breites und vertieftes Portfolio von Geschäften, die Unternehmen beim Übergang zu einem [INST] Du bist ein deutscher Schriftsteller. Bitte",
+      "postprocess_info": {
+        "issues_fixed": [
+          "instruction_tokens_leaked",
+          "system_prompt_leaked",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Ob er sich fremdenfeindlich äußert, Journalisten rüde angeht oder Wissenslücken in der internationalen Krisenpolitik offenbart - der Bewerber für das US-Präsidentenamt wirbelt den Wahlkampf kräftig auf.",
+      "human_text": "Ob er sich fremdenfeindlich äußert, Journalisten rüde angeht oder Wissenslücken in der internationalen Krisenpolitik offenbart - der Bewerber für das US-Präsidentenamt wirbelt den Wahlkampf kräftig auf.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Ob er sich fremdenfeindlich äußert, Journalisten rüde angeht oder Wissenslücken in der internationalen Krisenpolitik offenbart - der Bewerber für das US-Präsidentenamt wirbelt den Wahlkampf kräftig auf.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Ich zeige, wie man auch heute noch günstig und gut bauen kann.",
+      "human_text": "Ich zeige, wie man auch heute noch günstig und gut bauen kann.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Ich zeige, wie man auch heute noch günstig und gut bauen kann.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "In einem längeren Telefonat mit dem bayrischen Ministerpräsidenten Horst Seehofer (CSU) hat Landeshauptmann Josef Pühringer (VP) am Montag das weitere Vorgehen in der Flüchtlingsfrage akkordiert.",
+      "human_text": "In einem längeren Telefonat mit dem bayrischen Ministerpräsidenten Horst Seehofer (CSU) hat Landeshauptmann Josef Pühringer (VP) am Montag das weitere Vorgehen in der Flüchtlingsfrage akkordiert.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "In einem längeren Telefonat mit dem bayrischen Ministerpräsidenten Horst Seehofer (CSU) hat Landeshauptmann Josef Pühringer (VP) am Montag das weitere Vorgehen in der Flüchtlingsfrage akkordiert.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Clinton hat jedoch noch einen großen Vorsprung bei den älteren Wählern.",
+      "human_text": "Clinton hat jedoch noch einen großen Vorsprung bei den älteren Wählern.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Clinton hat jedoch noch einen großen Vorsprung bei den älteren Wählern.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Überhaupt bilde die sogenannte Vintage-Mode, die sich an vergangene Stilepochen anlehnt, ein zunehmendes Auftragspotential.",
+      "human_text": "Überhaupt bilde die sogenannte Vintage-Mode, die sich an vergangene Stilepochen anlehnt, ein zunehmendes Auftragspotential.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Überhaupt bilde die sogenannte Vintage-Mode, die sich an vergangene Stilepochen anlehnt, ein zunehmendes Auftragspotential.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "In diesem und dem nächsten Jahr stellt der Verband gemeinsam mit der DFB-Auswahl und der Bundesregierung jeweils 300 000 Euro für die Integration von Flüchtlingen zur Verfügung.",
+      "human_text": "In diesem und dem nächsten Jahr stellt der Verband gemeinsam mit der DFB-Auswahl und der Bundesregierung jeweils 300 000 Euro für die Integration von Flüchtlingen zur Verfügung.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "In diesem und dem nächsten Jahr stellt der Verband gemeinsam mit der DFB-Auswahl und der Bundesregierung jeweils 300 000 Euro für die Integration von Flüchtlingen zur Verfügung.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "\"Wir sind die Einzigen im Großraum Linz, die diese Marke verkaufen\", sagt die Mutter von zwei Töchtern, die selbst italienische Wurzeln hat.",
+      "human_text": "\"Wir sind die Einzigen im Großraum Linz, die diese Marke verkaufen\", sagt die Mutter von zwei Töchtern, die selbst italienische Wurzeln hat.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "\"Wir sind die Einzigen im Großraum Linz, die diese Marke verkaufen\", sagt die Mutter von zwei Töchtern, die selbst italienische Wurzeln hat.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Die Aggressivität der Federal Reserve beim Anheben der Zinssätze ist oft, wenn auch nicht immer, ein Faktor dabei, wie die Wirtschaft und die Finanzanlagen reagieren.",
+      "human_text": "Die Aggressivität der Federal Reserve beim Anheben der Zinssätze ist oft, wenn auch nicht immer, ein Faktor dabei, wie die Wirtschaft und die Finanzanlagen reagieren.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Die Aggressivität der Federal Reserve beim Anheben der Zinssätze ist oft, wenn auch nicht immer, ein Faktor dabei, wie die Wirtschaft und die Finanzanlagen reagieren.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Deutschland hat zwar - als Ergebnis europäischer Entscheidungen - seit einem knappen Jahrzehnt eine Antidiskriminierungsstelle und ein Allgemeines Gleichstellungsgesetz.",
+      "human_text": "Deutschland hat zwar - als Ergebnis europäischer Entscheidungen - seit einem knappen Jahrzehnt eine Antidiskriminierungsstelle und ein Allgemeines Gleichstellungsgesetz.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Deutschland hat zwar - als Ergebnis europäischer Entscheidungen - seit einem knappen Jahrzehnt eine Antidiskriminierungsstelle und ein Allgemeines Gleichstellungsgesetz.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "In den USA notierte der Dow-Jones-Index zuletzt rund 1 Prozent im Plus.",
+      "human_text": "In den USA notierte der Dow-Jones-Index zuletzt rund 1 Prozent im Plus.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "In den USA notierte der Dow-Jones-Index zuletzt rund 1 Prozent im Plus.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Warum sollten Paris oder Berlin politisches Kapital verschwenden, - sie haben auch misstrauische Wähler - um Zugeständnisse an die Briten zu machen, wenn dies alles sinnlos sein kann?",
+      "human_text": "Warum sollten Paris oder Berlin politisches Kapital verschwenden, - sie haben auch misstrauische Wähler - um Zugeständnisse an die Briten zu machen, wenn dies alles sinnlos sein kann?",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Warum sollten Paris oder Berlin politisches Kapital verschwenden, - sie haben auch misstrauische Wähler - um Zugeständnisse an die Briten zu machen, wenn dies alles sinnlos sein kann?",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "\"Ich möchte Menschen dazu auffordern, darüber nachzudenken - wer auch immer der Regisseur sein wird - wie sie die Figur der Harmony behandeln\", sagte Brown zunächst.",
+      "human_text": "\"Ich möchte Menschen dazu auffordern, darüber nachzudenken - wer auch immer der Regisseur sein wird - wie sie die Figur der Harmony behandeln\", sagte Brown zunächst.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "\"Ich möchte Menschen dazu auffordern, darüber nachzudenken - wer auch immer der Regisseur sein wird - wie sie die Figur der Harmony behandeln\", sagte Brown zunächst.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Eine direkte Beteiligung deutscher Soldaten an Kampfhandlungen im Irak würde aber überwiegend auf Ablehnung stoßen: 54 Prozent sprachen sich dagegen aus, 35 Prozent zeigten sich zustimmend.",
+      "human_text": "Eine direkte Beteiligung deutscher Soldaten an Kampfhandlungen im Irak würde aber überwiegend auf Ablehnung stoßen: 54 Prozent sprachen sich dagegen aus, 35 Prozent zeigten sich zustimmend.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Eine direkte Beteiligung deutscher Soldaten an Kampfhandlungen im Irak würde aber überwiegend auf Ablehnung stoßen: 54 Prozent sprachen sich dagegen aus, 35 Prozent zeigten sich zustimmend.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "So erlaubt der 75-Jährige gleich doppelt einen tiefen Einblick in seine Seele, seine Emotionen.",
+      "human_text": "So erlaubt der 75-Jährige gleich doppelt einen tiefen Einblick in seine Seele, seine Emotionen.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "So erlaubt der 75-Jährige gleich doppelt einen tiefen Einblick in seine Seele, seine Emotionen.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Seehofer hat mir versichert, dass die deutschen Grenzen nicht abgeriegelt werden.",
+      "human_text": "Seehofer hat mir versichert, dass die deutschen Grenzen nicht abgeriegelt werden.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Seehofer hat mir versichert, dass die deutschen Grenzen nicht abgeriegelt werden.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Die Generalsanierung der \"Neuen Werft\" in der Linzer Industriezeile ist offiziell abgeschlossen.",
+      "human_text": "Die Generalsanierung der \"Neuen Werft\" in der Linzer Industriezeile ist offiziell abgeschlossen.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Die Generalsanierung der \"Neuen Werft\" in der Linzer Industriezeile ist offiziell abgeschlossen.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Dennoch zeigt sich, dass eine Vielzahl von GOP-Wählern Trumps Kampagne als plausibel ansehen.",
+      "human_text": "Dennoch zeigt sich, dass eine Vielzahl von GOP-Wählern Trumps Kampagne als plausibel ansehen.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Dennoch zeigt sich, dass eine Vielzahl von GOP-Wählern Trumps Kampagne als plausibel ansehen.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Wir wollten gewinnen und wir haben gewonnen, obwohl ich es bedaure, dass wir nicht noch ein oder zwei weitere Tore erzielt haben.\"",
+      "human_text": "Wir wollten gewinnen und wir haben gewonnen, obwohl ich es bedaure, dass wir nicht noch ein oder zwei weitere Tore erzielt haben.\"",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Wir wollten gewinnen und wir haben gewonnen, obwohl ich es bedaure, dass wir nicht noch ein oder zwei weitere Tore erzielt haben.\"",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Die gestrandeten Zugpassagiere waren am Sonntagabend in Wels von einem ICE in einen Regionalzug Richtung Passau umgestiegen, um es nach der kurzfristig erfolgten Verkündigung, dass der Bahnverkehr nach Deutschland eingestellt",
+      "human_text": "Die gestrandeten Zugpassagiere waren am Sonntagabend in Wels von einem ICE in einen Regionalzug Richtung Passau umgestiegen, um es nach der kurzfristig erfolgten Verkündigung, dass der Bahnverkehr nach Deutschland eingestellt wurde, doch noch über die Grenze zu versuchen.",
+      "ai_generated": "Die gestrandeten Zugpassagiere waren am Sonntagabend in Wels von einem ICE in einen Regionalzug Richtung Passau umgestiegen, um es nach der kurzfristig erfolgten Verkündigung, dass der Bahnverkehr nach Deutschland eingestellt Du bist ein deutscher Schriftsteller. Bitte schreibe [OUTPUT_TOO_SHORT - 37_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Die gestrandeten Zugpassagiere waren am Sonntagabend in Wels von einem ICE in einen Regionalzug Richtung Passau umgestiegen, um es nach der kurzfristig erfolgten Verkündigung, dass der Bahnverkehr nach Deutschland eingestellt [INST] Du bist ein deutscher Schriftsteller. Bitte schreibe",
+      "postprocess_info": {
+        "issues_fixed": [
+          "instruction_tokens_leaked",
+          "system_prompt_leaked",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Bisher im September steht Sunrise bei durchschnittlich 349.000 Zuschauern zu 314.000 bei Today.",
+      "human_text": "Bisher im September steht Sunrise bei durchschnittlich 349.000 Zuschauern zu 314.000 bei Today.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Bisher im September steht Sunrise bei durchschnittlich 349.000 Zuschauern zu 314.000 bei Today.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Ursprünglich sollte ein Rahmen für das Abkommen bereits Ende dieses Jahres stehen.",
+      "human_text": "Ursprünglich sollte ein Rahmen für das Abkommen bereits Ende dieses Jahres stehen.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Ursprünglich sollte ein Rahmen für das Abkommen bereits Ende dieses Jahres stehen.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Bieber selbst, dessen viertes Album im November folgen soll, interessieren die vielen Nullen erstmal nicht.",
+      "human_text": "Bieber selbst, dessen viertes Album im November folgen soll, interessieren die vielen Nullen erstmal nicht.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Bieber selbst, dessen viertes Album im November folgen soll, interessieren die vielen Nullen erstmal nicht.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Der FW-Chef kritisierte, dass mehrere Bundesländer nicht konsequent seien: \"Wir bräuchten bundesweit einheitliche Standards der Bundesländer.\"",
+      "human_text": "Der FW-Chef kritisierte, dass mehrere Bundesländer nicht konsequent seien: \"Wir bräuchten bundesweit einheitliche Standards der Bundesländer.\"",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Der FW-Chef kritisierte, dass mehrere Bundesländer nicht konsequent seien: \"Wir bräuchten bundesweit einheitliche Standards der Bundesländer.\"",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "\"Die digitale Vernetzung des Pkws kann zur mehr Sicherheit und Effizienz im Straßenverkehr führen\", sagte der SPD-Verkehrspolitiker Sören Bartol.",
+      "human_text": "\"Die digitale Vernetzung des Pkws kann zur mehr Sicherheit und Effizienz im Straßenverkehr führen\", sagte der SPD-Verkehrspolitiker Sören Bartol.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "\"Die digitale Vernetzung des Pkws kann zur mehr Sicherheit und Effizienz im Straßenverkehr führen\", sagte der SPD-Verkehrspolitiker Sören Bartol.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Im Verhör gab der 20-Jährige zu, die Jugendliche getötet und ihre Leiche in einen Kanal in Rockenhausen geworfen zu haben.",
+      "human_text": "Im Verhör gab der 20-Jährige zu, die Jugendliche getötet und ihre Leiche in einen Kanal in Rockenhausen geworfen zu haben.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Im Verhör gab der 20-Jährige zu, die Jugendliche getötet und ihre Leiche in einen Kanal in Rockenhausen geworfen zu haben.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Ihm sei es wichtig, mit einer solch persönlichen Geschichte an die Öffentlichkeit zu gehen, sagte der Manager der \"SZ\": \"Jedem kann so etwas passieren.\"",
+      "human_text": "Ihm sei es wichtig, mit einer solch persönlichen Geschichte an die Öffentlichkeit zu gehen, sagte der Manager der \"SZ\": \"Jedem kann so etwas passieren.\"",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Ihm sei es wichtig, mit einer solch persönlichen Geschichte an die Öffentlichkeit zu gehen, sagte der Manager der \"SZ\": \"Jedem kann so etwas passieren.\"",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Allerdings weigerte er sich, die Bestellung von weiteren Reihen von The Voice in Zukunft auszuschließen oder Geld der Gebührenzahler für andere Unterhaltungs-Formate auszugeben.",
+      "human_text": "Allerdings weigerte er sich, die Bestellung von weiteren Reihen von The Voice in Zukunft auszuschließen oder Geld der Gebührenzahler für andere Unterhaltungs-Formate auszugeben.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Allerdings weigerte er sich, die Bestellung von weiteren Reihen von The Voice in Zukunft auszuschließen oder Geld der Gebührenzahler für andere Unterhaltungs-Formate auszugeben.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Burberry-Aktien waren nach ermutigenden Nachrichten vom Konkurrenz-Konzern für Luxusgüter Richemont 0,9 % höher.",
+      "human_text": "Burberry-Aktien waren nach ermutigenden Nachrichten vom Konkurrenz-Konzern für Luxusgüter Richemont 0,9 % höher.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Burberry-Aktien waren nach ermutigenden Nachrichten vom Konkurrenz-Konzern für Luxusgüter Richemont 0,9 % höher.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Der Islington North MP hat gesagt, dass die Fragestunde des Premierministers zu konfrontativ ist, und dass er sowohl \"Schlagfertigkeit\" und das Streiten mit Widerhaken unterlassen wird und sich stattdessen vorgenommen",
+      "human_text": "Der Islington North MP hat gesagt, dass die Fragestunde des Premierministers zu konfrontativ ist, und dass er sowohl \"Schlagfertigkeit\" und das Streiten mit Widerhaken unterlassen wird und sich stattdessen vorgenommen hat, sich auf ernsthafte Probleme wie Armut, Ungleichheit und die Herausforderungen für junge Menschen zu konzentrieren.",
+      "ai_generated": "Der Islington North MP hat gesagt, dass die Fragestunde des Premierministers zu konfrontativ ist, und dass er sowohl \"Schlagfertigkeit\" und das Streiten mit Widerhaken unterlassen wird und sich stattdessen vorgenommen Du bist ein deutscher Schriftsteller. Bitte schreibe einen Artikel mit etwa 150 Wörtern, der genau [OUTPUT_TOO_SHORT - 45_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Der Islington North MP hat gesagt, dass die Fragestunde des Premierministers zu konfrontativ ist, und dass er sowohl \"Schlagfertigkeit\" und das Streiten mit Widerhaken unterlassen wird und sich stattdessen vorgenommen [INST] Du bist ein deutscher Schriftsteller. Bitte schreibe einen Artikel mit etwa 150 Wörtern, der genau",
+      "postprocess_info": {
+        "issues_fixed": [
+          "instruction_tokens_leaked",
+          "system_prompt_leaked",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "In Freilassing trafen regelmäßig kleinere Gruppen von Flüchtlingen zu Fuß ein.",
+      "human_text": "In Freilassing trafen regelmäßig kleinere Gruppen von Flüchtlingen zu Fuß ein.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "In Freilassing trafen regelmäßig kleinere Gruppen von Flüchtlingen zu Fuß ein.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Ibrahimovic kehrte nach seiner Verletzung in einer von drei Änderungen in das Paris-Team zurück, das am Wochenende ein 2:2 Unentschieden auf eigenem Platz gegen Bordeaux in der Ersten Liga halten",
+      "human_text": "Ibrahimovic kehrte nach seiner Verletzung in einer von drei Änderungen in das Paris-Team zurück, das am Wochenende ein 2:2 Unentschieden auf eigenem Platz gegen Bordeaux in der Ersten Liga halten konnte, aber er wurde in der vierten Minute durch Di Maria ausgestochen.",
+      "ai_generated": "Ibrahimovic kehrte nach seiner Verletzung in einer von drei Änderungen in das Paris-Team zurück, das am Wochenende ein 2:2 Unentschieden auf eigenem Platz gegen Bordeaux in der Ersten Liga halten Du bist ein deutscher Schriftsteller. Bitte schreibe einen Artikel mit etwa [OUTPUT_TOO_SHORT - 41_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Ibrahimovic kehrte nach seiner Verletzung in einer von drei Änderungen in das Paris-Team zurück, das am Wochenende ein 2:2 Unentschieden auf eigenem Platz gegen Bordeaux in der Ersten Liga halten [INST] Du bist ein deutscher Schriftsteller. Bitte schreibe einen Artikel mit etwa",
+      "postprocess_info": {
+        "issues_fixed": [
+          "instruction_tokens_leaked",
+          "system_prompt_leaked",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Der leitende Produzent Kent Weed setzte sich mit The Hollywood Reporter hin, um das Finale zu diskutieren und warum Britten, obwohl er als erster überhaupt den Parcours beendete, nicht irgendein",
+      "human_text": "Der leitende Produzent Kent Weed setzte sich mit The Hollywood Reporter hin, um das Finale zu diskutieren und warum Britten, obwohl er als erster überhaupt den Parcours beendete, nicht irgendein Preisgeld erhält.",
+      "ai_generated": "Der leitende Produzent Kent Weed setzte sich mit The Hollywood Reporter hin, um das Finale zu diskutieren und warum Britten, obwohl er als erster überhaupt den Parcours beendete, nicht irgendein Du [OUTPUT_TOO_SHORT - 31_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Der leitende Produzent Kent Weed setzte sich mit The Hollywood Reporter hin, um das Finale zu diskutieren und warum Britten, obwohl er als erster überhaupt den Parcours beendete, nicht irgendein [INST] Du",
+      "postprocess_info": {
+        "issues_fixed": [
+          "instruction_tokens_leaked",
+          "system_prompt_leaked",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Wenn wir Ihr Material in BBC-Programmen oder online verwenden, veröffentlichen wir Ihren Namen so veröffentlichen, wie Sie ihn angeben (wenn Sie uns nicht bitten, dies zu unterlassen), aber wir werden",
+      "human_text": "Wenn wir Ihr Material in BBC-Programmen oder online verwenden, veröffentlichen wir Ihren Namen so veröffentlichen, wie Sie ihn angeben (wenn Sie uns nicht bitten, dies zu unterlassen), aber wir werden nie Ihre E-Mail-Adresse veröffentlichen.",
+      "ai_generated": "Wenn wir Ihr Material in BBC-Programmen oder online verwenden, veröffentlichen wir Ihren Namen so veröffentlichen, wie Sie ihn angeben (wenn Sie uns nicht bitten, dies zu unterlassen), aber wir werden Du bist ein [OUTPUT_TOO_SHORT - 33_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Wenn wir Ihr Material in BBC-Programmen oder online verwenden, veröffentlichen wir Ihren Namen so veröffentlichen, wie Sie ihn angeben (wenn Sie uns nicht bitten, dies zu unterlassen), aber wir werden [INST] Du bist ein",
+      "postprocess_info": {
+        "issues_fixed": [
+          "instruction_tokens_leaked",
+          "system_prompt_leaked",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Sie wurde vor Ort notärztlich behandelt und von Rettungskräften in ein Krankenhaus gebracht.",
+      "human_text": "Sie wurde vor Ort notärztlich behandelt und von Rettungskräften in ein Krankenhaus gebracht.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Sie wurde vor Ort notärztlich behandelt und von Rettungskräften in ein Krankenhaus gebracht.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Die Polizei sagte, Lamb habe Verwandte zu einem bestimmten Zeitpunkt am Montag angerufen, um ihnen zu sagen, \"er gehe nicht ins Gefängnis\".",
+      "human_text": "Die Polizei sagte, Lamb habe Verwandte zu einem bestimmten Zeitpunkt am Montag angerufen, um ihnen zu sagen, \"er gehe nicht ins Gefängnis\".",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Die Polizei sagte, Lamb habe Verwandte zu einem bestimmten Zeitpunkt am Montag angerufen, um ihnen zu sagen, \"er gehe nicht ins Gefängnis\".",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Der Rückgang bei den Quoten des zweiten Abends von The Chase Australia wird Nine zuversichtlich stimmen, dass Hot-Seat sich letztendlich um 17:30 Uhr durchsetzen wird.",
+      "human_text": "Der Rückgang bei den Quoten des zweiten Abends von The Chase Australia wird Nine zuversichtlich stimmen, dass Hot-Seat sich letztendlich um 17:30 Uhr durchsetzen wird.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Der Rückgang bei den Quoten des zweiten Abends von The Chase Australia wird Nine zuversichtlich stimmen, dass Hot-Seat sich letztendlich um 17:30 Uhr durchsetzen wird.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Aber egal, wie einige Republikaner versuchen, Donald Trump von den oberen Rängen bei Umfragen nach unten zu ziehen, es hat (noch) nicht funktioniert.",
+      "human_text": "Aber egal, wie einige Republikaner versuchen, Donald Trump von den oberen Rängen bei Umfragen nach unten zu ziehen, es hat (noch) nicht funktioniert.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Aber egal, wie einige Republikaner versuchen, Donald Trump von den oberen Rängen bei Umfragen nach unten zu ziehen, es hat (noch) nicht funktioniert.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "NHC sagt 60-prozentige Chance für Zyklon südlich der Kapverdischen Inseln voraus",
+      "human_text": "NHC sagt 60-prozentige Chance für Zyklon südlich der Kapverdischen Inseln voraus",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "NHC sagt 60-prozentige Chance für Zyklon südlich der Kapverdischen Inseln voraus",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Deutschland soll nach dem Willen der Bundesregierung beim Wandel des Autos technologischer Vorreiter sein.",
+      "human_text": "Deutschland soll nach dem Willen der Bundesregierung beim Wandel des Autos technologischer Vorreiter sein.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Deutschland soll nach dem Willen der Bundesregierung beim Wandel des Autos technologischer Vorreiter sein.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Das Unternehmen verkaufte die neuen Beteiligungen zu 125 Pence je Aktie, was einen 2,4-Prozent-Rabatt auf den Schlusskurs am Dienstag bedeutete.",
+      "human_text": "Das Unternehmen verkaufte die neuen Beteiligungen zu 125 Pence je Aktie, was einen 2,4-Prozent-Rabatt auf den Schlusskurs am Dienstag bedeutete.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Das Unternehmen verkaufte die neuen Beteiligungen zu 125 Pence je Aktie, was einen 2,4-Prozent-Rabatt auf den Schlusskurs am Dienstag bedeutete.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Sehen Sie ein, warum dieses Programm oft diskutiert wird, weil es nicht originell ist und nicht besonders markant?",
+      "human_text": "Sehen Sie ein, warum dieses Programm oft diskutiert wird, weil es nicht originell ist und nicht besonders markant?",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Sehen Sie ein, warum dieses Programm oft diskutiert wird, weil es nicht originell ist und nicht besonders markant?",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Van Gaal vermutete, dass der italienische Schiedsrichter sich geirrt hatte.",
+      "human_text": "Van Gaal vermutete, dass der italienische Schiedsrichter sich geirrt hatte.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Van Gaal vermutete, dass der italienische Schiedsrichter sich geirrt hatte.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Der Brite gewann bereits sieben der bisherigen zwölf Saisonrennen und nimmt den Flutlicht-Grand-Prix in dem Stadtstaat ebenfalls als Favorit in Angriff.",
+      "human_text": "Der Brite gewann bereits sieben der bisherigen zwölf Saisonrennen und nimmt den Flutlicht-Grand-Prix in dem Stadtstaat ebenfalls als Favorit in Angriff.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Der Brite gewann bereits sieben der bisherigen zwölf Saisonrennen und nimmt den Flutlicht-Grand-Prix in dem Stadtstaat ebenfalls als Favorit in Angriff.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Unter dem Eispanzer des Saturnmonds Enceladus schwappt ein globaler Ozean.",
+      "human_text": "Unter dem Eispanzer des Saturnmonds Enceladus schwappt ein globaler Ozean.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Unter dem Eispanzer des Saturnmonds Enceladus schwappt ein globaler Ozean.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Er forderte \"weniger Theater und mehr Fakten\" bei dieser wöchentlichen Veranstaltung.",
+      "human_text": "Er forderte \"weniger Theater und mehr Fakten\" bei dieser wöchentlichen Veranstaltung.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Er forderte \"weniger Theater und mehr Fakten\" bei dieser wöchentlichen Veranstaltung.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "\"Es ist unmöglich, dass jeder nach Europa kommen kann\", sagte er in seiner Rede.",
+      "human_text": "\"Es ist unmöglich, dass jeder nach Europa kommen kann\", sagte er in seiner Rede.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "\"Es ist unmöglich, dass jeder nach Europa kommen kann\", sagte er in seiner Rede.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Die Aktien des Verpackungs- und Papierkonzerns Mondi waren die größten Verlierer auf dem Index, und zwar mit einem Rückgang um 4,3 %, nachdem Goldman Sachs seine Einschätzung für die Firma",
+      "human_text": "Die Aktien des Verpackungs- und Papierkonzerns Mondi waren die größten Verlierer auf dem Index, und zwar mit einem Rückgang um 4,3 %, nachdem Goldman Sachs seine Einschätzung für die Firma Rating auf \"verkaufen\" gesetzt hatte.",
+      "ai_generated": "Die Aktien des Verpackungs- und Papierkonzerns Mondi waren die größten Verlierer auf dem Index, und zwar mit einem Rückgang um 4,3 %, nachdem Goldman Sachs seine Einschätzung für die Firma Du bist ein deutscher [OUTPUT_TOO_SHORT - 34_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Die Aktien des Verpackungs- und Papierkonzerns Mondi waren die größten Verlierer auf dem Index, und zwar mit einem Rückgang um 4,3 %, nachdem Goldman Sachs seine Einschätzung für die Firma [INST] Du bist ein deutscher",
+      "postprocess_info": {
+        "issues_fixed": [
+          "instruction_tokens_leaked",
+          "system_prompt_leaked",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Dazu gehört ein \"einzigartig geformter Gefechtskopf, der herausragende Nachwirkungs-Effekte im Innern des Ziels liefert.\"",
+      "human_text": "Dazu gehört ein \"einzigartig geformter Gefechtskopf, der herausragende Nachwirkungs-Effekte im Innern des Ziels liefert.\"",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Dazu gehört ein \"einzigartig geformter Gefechtskopf, der herausragende Nachwirkungs-Effekte im Innern des Ziels liefert.\"",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Von Clintons Unterstützern wird auch ihre Verbindung mit Bill Clinton (9 Prozent) erwähnt.",
+      "human_text": "Von Clintons Unterstützern wird auch ihre Verbindung mit Bill Clinton (9 Prozent) erwähnt.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Von Clintons Unterstützern wird auch ihre Verbindung mit Bill Clinton (9 Prozent) erwähnt.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Jeavons-Fellows und Markoski nannten beide schnell - außer sich selbst - Mackay als beste Partnerin für Wood.",
+      "human_text": "Jeavons-Fellows und Markoski nannten beide schnell - außer sich selbst - Mackay als beste Partnerin für Wood.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Jeavons-Fellows und Markoski nannten beide schnell - außer sich selbst - Mackay als beste Partnerin für Wood.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "2009 und im vergangenen Jahr konnte der 30 Jahre alte Brite das Rennen gewinnen.",
+      "human_text": "2009 und im vergangenen Jahr konnte der 30 Jahre alte Brite das Rennen gewinnen.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "2009 und im vergangenen Jahr konnte der 30 Jahre alte Brite das Rennen gewinnen.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Er hat mich gebeten, einer der vier offiziellen Zeugen bei seinem Tod zu sein.",
+      "human_text": "Er hat mich gebeten, einer der vier offiziellen Zeugen bei seinem Tod zu sein.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Er hat mich gebeten, einer der vier offiziellen Zeugen bei seinem Tod zu sein.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Die Aktie fiel über 2,5 Prozent im Premarket-Handel 45 Minuten vor der Eröffnung am Mittwoch.",
+      "human_text": "Die Aktie fiel über 2,5 Prozent im Premarket-Handel 45 Minuten vor der Eröffnung am Mittwoch.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Die Aktie fiel über 2,5 Prozent im Premarket-Handel 45 Minuten vor der Eröffnung am Mittwoch.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Der Tweet verdiente mehr als 5.000 Retweets und 4.000 Likes seit seiner Veröffentlichung.",
+      "human_text": "Der Tweet verdiente mehr als 5.000 Retweets und 4.000 Likes seit seiner Veröffentlichung.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Der Tweet verdiente mehr als 5.000 Retweets und 4.000 Likes seit seiner Veröffentlichung.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Partei- und Fraktionschef Hubert Aiwanger warnte zu Beginn der FW-Herbstklausur in Großwallstadt vor einer schweren Krise an Bayerns Schulen, wenn es für die vielen neuen Schüler nicht entsprechend neue Lehrer",
+      "human_text": "Partei- und Fraktionschef Hubert Aiwanger warnte zu Beginn der FW-Herbstklausur in Großwallstadt vor einer schweren Krise an Bayerns Schulen, wenn es für die vielen neuen Schüler nicht entsprechend neue Lehrer gibt: \"Wir brauchen mindestens 1000 zusätzliche Lehrer, um die Schulen vor dem Kollaps zu bewahren\", sagte Aiwanger.",
+      "ai_generated": "Partei- und Fraktionschef Hubert Aiwanger warnte zu Beginn der FW-Herbstklausur in Großwallstadt vor einer schweren Krise an Bayerns Schulen, wenn es für die vielen neuen Schüler nicht entsprechend neue Lehrer Du bist ein deutscher Schriftsteller. Bitte schreibe einen Artikel mit etwa 150 Wörtern, der genau so [OUTPUT_TOO_SHORT - 46_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Partei- und Fraktionschef Hubert Aiwanger warnte zu Beginn der FW-Herbstklausur in Großwallstadt vor einer schweren Krise an Bayerns Schulen, wenn es für die vielen neuen Schüler nicht entsprechend neue Lehrer [INST] Du bist ein deutscher Schriftsteller. Bitte schreibe einen Artikel mit etwa 150 Wörtern, der genau so",
+      "postprocess_info": {
+        "issues_fixed": [
+          "instruction_tokens_leaked",
+          "system_prompt_leaked",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Fast 80.000 Menschen sterben jährlich an einer Krankheit mit Bezug zum Rauchen, und Rauchen kostet das Nationale Gesundheitssystem zwei Mrd. £ pro Jahr.",
+      "human_text": "Fast 80.000 Menschen sterben jährlich an einer Krankheit mit Bezug zum Rauchen, und Rauchen kostet das Nationale Gesundheitssystem zwei Mrd. £ pro Jahr.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Fast 80.000 Menschen sterben jährlich an einer Krankheit mit Bezug zum Rauchen, und Rauchen kostet das Nationale Gesundheitssystem zwei Mrd. £ pro Jahr.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Bei Anleihen scheinen die Renditen die Richtung zu wechseln, sobald die erste Erhöhung/Senkung in dem Zyklus erfolgt.",
+      "human_text": "Bei Anleihen scheinen die Renditen die Richtung zu wechseln, sobald die erste Erhöhung/Senkung in dem Zyklus erfolgt.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Bei Anleihen scheinen die Renditen die Richtung zu wechseln, sobald die erste Erhöhung/Senkung in dem Zyklus erfolgt.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Das Angebot des ambulanten Ökumenischen Hospizdienstes ist kostenfrei und konfessionsunabhängig.",
+      "human_text": "Das Angebot des ambulanten Ökumenischen Hospizdienstes ist kostenfrei und konfessionsunabhängig.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Das Angebot des ambulanten Ökumenischen Hospizdienstes ist kostenfrei und konfessionsunabhängig.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Zudem würden Busse aus Presevo an der mazedonisch-serbischen Grenze, die bisher Migranten an die ungarische Grenze gebracht hatten, Richtung Kroatien umgeleitet, berichteten kroatische und serbische Medien am Mittwoch übereinstimmend.",
+      "human_text": "Zudem würden Busse aus Presevo an der mazedonisch-serbischen Grenze, die bisher Migranten an die ungarische Grenze gebracht hatten, Richtung Kroatien umgeleitet, berichteten kroatische und serbische Medien am Mittwoch übereinstimmend.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Zudem würden Busse aus Presevo an der mazedonisch-serbischen Grenze, die bisher Migranten an die ungarische Grenze gebracht hatten, Richtung Kroatien umgeleitet, berichteten kroatische und serbische Medien am Mittwoch übereinstimmend.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Der Produzent von Dear White People setzte sich für die Finalisten Leo Angelos und Kristen Brancaccio für die Regie-Rechte an dem Film ein; Damon erwiderte, dass ihre Regie \"am Ende",
+      "human_text": "Der Produzent von Dear White People setzte sich für die Finalisten Leo Angelos und Kristen Brancaccio für die Regie-Rechte an dem Film ein; Damon erwiderte, dass ihre Regie \"am Ende uns etwas geben könnte, was wir nicht wollen.\"",
+      "ai_generated": "Der Produzent von Dear White People setzte sich für die Finalisten Leo Angelos und Kristen Brancaccio für die Regie-Rechte an dem Film ein; Damon erwiderte, dass ihre Regie \"am Ende Du bist ein deutscher Schriftsteller. Bitte schreibe [OUTPUT_TOO_SHORT - 37_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Der Produzent von Dear White People setzte sich für die Finalisten Leo Angelos und Kristen Brancaccio für die Regie-Rechte an dem Film ein; Damon erwiderte, dass ihre Regie \"am Ende [INST] Du bist ein deutscher Schriftsteller. Bitte schreibe",
+      "postprocess_info": {
+        "issues_fixed": [
+          "instruction_tokens_leaked",
+          "system_prompt_leaked",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Die Männer, die uns kontaktieren, fühlen sich oft nicht in der Lage, mit Freunden zu sprechen.",
+      "human_text": "Die Männer, die uns kontaktieren, fühlen sich oft nicht in der Lage, mit Freunden zu sprechen.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Die Männer, die uns kontaktieren, fühlen sich oft nicht in der Lage, mit Freunden zu sprechen.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Das System wird nach und nach getestet und durch Testprogramme verbessert.",
+      "human_text": "Das System wird nach und nach getestet und durch Testprogramme verbessert.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Das System wird nach und nach getestet und durch Testprogramme verbessert.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Das Pfund stieg sprungartig nach Daten, die einen Anstieg im Lohnwachstum des Vereinigten Königreichs anzeigen. Parallel dazu wurde der FTSE 100 durch das Gebotsziel SABMiller gesteigert.",
+      "human_text": "Das Pfund stieg sprungartig nach Daten, die einen Anstieg im Lohnwachstum des Vereinigten Königreichs anzeigen. Parallel dazu wurde der FTSE 100 durch das Gebotsziel SABMiller gesteigert.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Das Pfund stieg sprungartig nach Daten, die einen Anstieg im Lohnwachstum des Vereinigten Königreichs anzeigen. Parallel dazu wurde der FTSE 100 durch das Gebotsziel SABMiller gesteigert.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Dr. Frank Müller übernimmt Praxis Felstehausen und investiert 310000 Euro",
+      "human_text": "Dr. Frank Müller übernimmt Praxis Felstehausen und investiert 310000 Euro",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Dr. Frank Müller übernimmt Praxis Felstehausen und investiert 310000 Euro",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "\"Wenn es mehr als einen Finalisten gibt, erhält es derjenige mit der schnellsten Zeit\", sagte Weed.",
+      "human_text": "\"Wenn es mehr als einen Finalisten gibt, erhält es derjenige mit der schnellsten Zeit\", sagte Weed.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "\"Wenn es mehr als einen Finalisten gibt, erhält es derjenige mit der schnellsten Zeit\", sagte Weed.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Er fügte hinzu, er wünsche sich, dass das Unternehmen \"einen Hit aus unserem hauseigenen Stall finde\", wenn es das nächste Mal eine Unterhaltungsserie starte.",
+      "human_text": "Er fügte hinzu, er wünsche sich, dass das Unternehmen \"einen Hit aus unserem hauseigenen Stall finde\", wenn es das nächste Mal eine Unterhaltungsserie starte.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Er fügte hinzu, er wünsche sich, dass das Unternehmen \"einen Hit aus unserem hauseigenen Stall finde\", wenn es das nächste Mal eine Unterhaltungsserie starte.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Er will das Thema auch mit seinen Amtskollegen aus den G7-Staaten besprechen, die auf der IAA auch mit Vertretern der Industrie zusammenkommen.",
+      "human_text": "Er will das Thema auch mit seinen Amtskollegen aus den G7-Staaten besprechen, die auf der IAA auch mit Vertretern der Industrie zusammenkommen.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Er will das Thema auch mit seinen Amtskollegen aus den G7-Staaten besprechen, die auf der IAA auch mit Vertretern der Industrie zusammenkommen.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Geduldete Flüchtlinge mussten bislang vier Jahre in Deutschland gelebt haben, um Bafög-berechtigt zu sein, vom 1. Januar 2016 an verkürzt sich diese Spanne auf 15 Monate.",
+      "human_text": "Geduldete Flüchtlinge mussten bislang vier Jahre in Deutschland gelebt haben, um Bafög-berechtigt zu sein, vom 1. Januar 2016 an verkürzt sich diese Spanne auf 15 Monate.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Geduldete Flüchtlinge mussten bislang vier Jahre in Deutschland gelebt haben, um Bafög-berechtigt zu sein, vom 1. Januar 2016 an verkürzt sich diese Spanne auf 15 Monate.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Moreno erlitt einen Beinbruch, als Mexiko gegen Van Gaals Holland-Mannschaft bei der WM 2014 spielte.",
+      "human_text": "Moreno erlitt einen Beinbruch, als Mexiko gegen Van Gaals Holland-Mannschaft bei der WM 2014 spielte.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Moreno erlitt einen Beinbruch, als Mexiko gegen Van Gaals Holland-Mannschaft bei der WM 2014 spielte.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Simon Donnelly beharrt darauf, dass der Vorstand von Dundee United noch Vertrauen in das Management-Team hat, die Dinge zu drehen - gesteht aber, dass der Niedergang auf dem Spielfeld enden",
+      "human_text": "Simon Donnelly beharrt darauf, dass der Vorstand von Dundee United noch Vertrauen in das Management-Team hat, die Dinge zu drehen - gesteht aber, dass der Niedergang auf dem Spielfeld enden muss.",
+      "ai_generated": "Simon Donnelly beharrt darauf, dass der Vorstand von Dundee United noch Vertrauen in das Management-Team hat, die Dinge zu drehen - gesteht aber, dass der Niedergang auf dem Spielfeld enden [INST] [OUTPUT_TOO_SHORT - 31_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Simon Donnelly beharrt darauf, dass der Vorstand von Dundee United noch Vertrauen in das Management-Team hat, die Dinge zu drehen - gesteht aber, dass der Niedergang auf dem Spielfeld enden [INST]",
+      "postprocess_info": {
+        "issues_fixed": [
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "\"Offensichtlich wird der Arbeitsmarkt und die Inflation in erster Linie das wichtigste sein, was sie beobachten\", sagte Lindsey M. Piegza, Chefökonomin bei der Maklerfirma Stifel Nicolaus & Co.",
+      "human_text": "\"Offensichtlich wird der Arbeitsmarkt und die Inflation in erster Linie das wichtigste sein, was sie beobachten\", sagte Lindsey M. Piegza, Chefökonomin bei der Maklerfirma Stifel Nicolaus & Co.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "\"Offensichtlich wird der Arbeitsmarkt und die Inflation in erster Linie das wichtigste sein, was sie beobachten\", sagte Lindsey M. Piegza, Chefökonomin bei der Maklerfirma Stifel Nicolaus & Co.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Den \"vierbeinigen Artisten\", wie sie liebevoll genannt werden, wird nach Möglichkeit jeder Wunsch von den Augen abgelesen.",
+      "human_text": "Den \"vierbeinigen Artisten\", wie sie liebevoll genannt werden, wird nach Möglichkeit jeder Wunsch von den Augen abgelesen.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Den \"vierbeinigen Artisten\", wie sie liebevoll genannt werden, wird nach Möglichkeit jeder Wunsch von den Augen abgelesen.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Die Lufthansa baut ihre Unternehmensstruktur um und wertet die Billigtochter Eurowings auf.",
+      "human_text": "Die Lufthansa baut ihre Unternehmensstruktur um und wertet die Billigtochter Eurowings auf.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Die Lufthansa baut ihre Unternehmensstruktur um und wertet die Billigtochter Eurowings auf.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Ihr Zimmer sollte ein Refugium sein, doch viele Studentenwohnheime bilden eine Raum-zu-Raum-Bummel-Kultur, die freundlich und sozial ist und zu lebenslanger Freundschaft führen kann.",
+      "human_text": "Ihr Zimmer sollte ein Refugium sein, doch viele Studentenwohnheime bilden eine Raum-zu-Raum-Bummel-Kultur, die freundlich und sozial ist und zu lebenslanger Freundschaft führen kann.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Ihr Zimmer sollte ein Refugium sein, doch viele Studentenwohnheime bilden eine Raum-zu-Raum-Bummel-Kultur, die freundlich und sozial ist und zu lebenslanger Freundschaft führen kann.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Eine Untersuchung habe eine Adduktorenverletzung bei dem 27-Jährigen ergeben, teilte der Verein mit.",
+      "human_text": "Eine Untersuchung habe eine Adduktorenverletzung bei dem 27-Jährigen ergeben, teilte der Verein mit.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Eine Untersuchung habe eine Adduktorenverletzung bei dem 27-Jährigen ergeben, teilte der Verein mit.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Eigentlich sei er dagegen gewesen, denn: \"Für mich klang eine Ausstellung ein bisschen nach Tod\", sagte er.",
+      "human_text": "Eigentlich sei er dagegen gewesen, denn: \"Für mich klang eine Ausstellung ein bisschen nach Tod\", sagte er.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Eigentlich sei er dagegen gewesen, denn: \"Für mich klang eine Ausstellung ein bisschen nach Tod\", sagte er.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Die Stadt Emden hatte einen Teil des Grundstücks, das an der Ringstraße / Ecke Große Straße liegt, bereits vor einigen Monaten gekauft und das darauf befindliche Gebäude abreißen lassen.",
+      "human_text": "Die Stadt Emden hatte einen Teil des Grundstücks, das an der Ringstraße / Ecke Große Straße liegt, bereits vor einigen Monaten gekauft und das darauf befindliche Gebäude abreißen lassen.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Die Stadt Emden hatte einen Teil des Grundstücks, das an der Ringstraße / Ecke Große Straße liegt, bereits vor einigen Monaten gekauft und das darauf befindliche Gebäude abreißen lassen.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Letzte Woche erzählte der führende Fondsmanager Hamish Douglass, der Gründer der Magellan Financial Group, bei einem Geschäftsessen in Melbourne, dass Metcash wahrscheinlich innerhalb eines Jahrzehnts. Metcash verschwinden werde.",
+      "human_text": "Letzte Woche erzählte der führende Fondsmanager Hamish Douglass, der Gründer der Magellan Financial Group, bei einem Geschäftsessen in Melbourne, dass Metcash wahrscheinlich innerhalb eines Jahrzehnts. Metcash verschwinden werde.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Letzte Woche erzählte der führende Fondsmanager Hamish Douglass, der Gründer der Magellan Financial Group, bei einem Geschäftsessen in Melbourne, dass Metcash wahrscheinlich innerhalb eines Jahrzehnts. Metcash verschwinden werde.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Ob die verbliebenen Flüchtlinge nun zur kroatischen Grenze weiterreisen wollen, ist noch unklar.",
+      "human_text": "Ob die verbliebenen Flüchtlinge nun zur kroatischen Grenze weiterreisen wollen, ist noch unklar.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Ob die verbliebenen Flüchtlinge nun zur kroatischen Grenze weiterreisen wollen, ist noch unklar.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "HP hat eine massive Umstrukturierung durchlaufen, um die Abkehr von traditionellen PCs hin zu mobilen Geräten zu bewältigen.",
+      "human_text": "HP hat eine massive Umstrukturierung durchlaufen, um die Abkehr von traditionellen PCs hin zu mobilen Geräten zu bewältigen.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "HP hat eine massive Umstrukturierung durchlaufen, um die Abkehr von traditionellen PCs hin zu mobilen Geräten zu bewältigen.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Im Jahr 2006 fuhr Cousins sein Auto in den Graben, um einer Alkohol-Kontrolle zu entgehen und versuchte dann, über den Swan River zu schwimmen.",
+      "human_text": "Im Jahr 2006 fuhr Cousins sein Auto in den Graben, um einer Alkohol-Kontrolle zu entgehen und versuchte dann, über den Swan River zu schwimmen.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Im Jahr 2006 fuhr Cousins sein Auto in den Graben, um einer Alkohol-Kontrolle zu entgehen und versuchte dann, über den Swan River zu schwimmen.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Kurz bevor Donald Trump seine Kandidatur Mitte Juni ankündigte, zeigte eine Umfrage der Monmouth-University, dass nur zwei von zehn Republikanern den Immobilien-Mogul positiv sahen.",
+      "human_text": "Kurz bevor Donald Trump seine Kandidatur Mitte Juni ankündigte, zeigte eine Umfrage der Monmouth-University, dass nur zwei von zehn Republikanern den Immobilien-Mogul positiv sahen.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Kurz bevor Donald Trump seine Kandidatur Mitte Juni ankündigte, zeigte eine Umfrage der Monmouth-University, dass nur zwei von zehn Republikanern den Immobilien-Mogul positiv sahen.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Beim Champions-League-Spiel bei der PSV Eindhoven wurde der Verteidiger bei einem Tackling von Héctor Moreno getroffen und nach langer Behandlung ausgewechselt.",
+      "human_text": "Beim Champions-League-Spiel bei der PSV Eindhoven wurde der Verteidiger bei einem Tackling von Héctor Moreno getroffen und nach langer Behandlung ausgewechselt.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Beim Champions-League-Spiel bei der PSV Eindhoven wurde der Verteidiger bei einem Tackling von Héctor Moreno getroffen und nach langer Behandlung ausgewechselt.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Es gibt Desinfektionsmittel mit Erdbeer-, Weintrauben- und Orangenduft, die für Kinder sehr ansprechend sind.",
+      "human_text": "Es gibt Desinfektionsmittel mit Erdbeer-, Weintrauben- und Orangenduft, die für Kinder sehr ansprechend sind.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Es gibt Desinfektionsmittel mit Erdbeer-, Weintrauben- und Orangenduft, die für Kinder sehr ansprechend sind.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Leute hier reden nicht nur über die Rückkehr der Rangers.",
+      "human_text": "Leute hier reden nicht nur über die Rückkehr der Rangers.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Leute hier reden nicht nur über die Rückkehr der Rangers.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "\"Aufgrund der Situation, die durch die Massenmigration entstanden ist, erklärt die ungarische Regierung den Notzustand\", sagte Regierungssprecher Zoltan Kovacs Reportern in der südlichen Stadt Szeged.",
+      "human_text": "\"Aufgrund der Situation, die durch die Massenmigration entstanden ist, erklärt die ungarische Regierung den Notzustand\", sagte Regierungssprecher Zoltan Kovacs Reportern in der südlichen Stadt Szeged.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "\"Aufgrund der Situation, die durch die Massenmigration entstanden ist, erklärt die ungarische Regierung den Notzustand\", sagte Regierungssprecher Zoltan Kovacs Reportern in der südlichen Stadt Szeged.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Während es früher ein Arbeitsverbot für Asylbewerber von bis zu fünf Jahren gab, wurde dieses im November 2014 auf drei Monate reduziert, ebenso wie die Residenzpflicht, die Asylbewerber auf einen",
+      "human_text": "Während es früher ein Arbeitsverbot für Asylbewerber von bis zu fünf Jahren gab, wurde dieses im November 2014 auf drei Monate reduziert, ebenso wie die Residenzpflicht, die Asylbewerber auf einen Wohnort beschränkt.",
+      "ai_generated": "Während es früher ein Arbeitsverbot für Asylbewerber von bis zu fünf Jahren gab, wurde dieses im November 2014 auf drei Monate reduziert, ebenso wie die Residenzpflicht, die Asylbewerber auf einen Du [OUTPUT_TOO_SHORT - 31_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Während es früher ein Arbeitsverbot für Asylbewerber von bis zu fünf Jahren gab, wurde dieses im November 2014 auf drei Monate reduziert, ebenso wie die Residenzpflicht, die Asylbewerber auf einen [INST] Du",
+      "postprocess_info": {
+        "issues_fixed": [
+          "instruction_tokens_leaked",
+          "system_prompt_leaked",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Dabei sollten sich die Investitionen in zukunftsträchtige Wafer-Technologien und der Fokus auf den Automarkt auszahlen.",
+      "human_text": "Dabei sollten sich die Investitionen in zukunftsträchtige Wafer-Technologien und der Fokus auf den Automarkt auszahlen.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Dabei sollten sich die Investitionen in zukunftsträchtige Wafer-Technologien und der Fokus auf den Automarkt auszahlen.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Bei der Suche nach der jungen Frau stießen die Ermittler zunächst auf persönliche Gegenstände des Opfers.",
+      "human_text": "Bei der Suche nach der jungen Frau stießen die Ermittler zunächst auf persönliche Gegenstände des Opfers.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Bei der Suche nach der jungen Frau stießen die Ermittler zunächst auf persönliche Gegenstände des Opfers.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    },
+    {
+      "dataset": "wmt16_de",
+      "prefix": "Im Nachbarland ist der dortige Alpenverein für die Vergabe der Auszeichnung zuständig.",
+      "human_text": "Im Nachbarland ist der dortige Alpenverein für die Vergabe der Auszeichnung zuständig.",
+      "ai_generated": "[GENERATION_FAILED - IDENTICAL_OUTPUT] [OUTPUT_TOO_SHORT - 3_WORDS]",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "mixtral-8x7b",
+      "ai_generated_raw": "Im Nachbarland ist der dortige Alpenverein für die Vergabe der Auszeichnung zuständig.",
+      "postprocess_info": {
+        "issues_fixed": [
+          "german_duplicate_fixed",
+          "output_too_short"
+        ],
+        "is_cleaned": true
+      }
+    }
+  ],
+  "status": "completed",
+  "last_updated": "2025-09-17 11:01:50.969391",
+  "postprocessing_applied": true,
+  "postprocessing_summary": {
+    "total_samples": 125,
+    "cleaned_samples": 125,
+    "issues_breakdown": {
+      "german_duplicate_fixed": 108,
+      "output_too_short": 125,
+      "instruction_tokens_leaked": 15,
+      "system_prompt_leaked": 15
+    }
+  }
+}

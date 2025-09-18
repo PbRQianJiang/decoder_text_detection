@@ -1,0 +1,8 @@
+Command: cd src/generation && python model_inference.py         --model mixtral-8x7b         --dataset wmt16_de         --n_samples 125         --cache_dir /mnt/data/users/qian_jiang/models         --data_dir ../../data/prompts         --output_dir ../../results         --exp_name mixtral-8x7b_wmt16_de_topk20         --do_sample --top_k 20 --temperature 0.8 --repetition_penalty 1.0
+Started at: 16 سبت, 2025 +04 05:31:54 م
+----------------------------------------
+./scripts/run_experiments.sh: line 70: cd: src/generation: No such file or directory
+----------------------------------------
+Finished at: 16 سبت, 2025 +04 05:31:54 م
+Exit status: 1
+ERROR: Experiment failed with exit code 1

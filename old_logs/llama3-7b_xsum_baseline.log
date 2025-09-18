@@ -1,0 +1,29 @@
+Command: cd '/home/xiuying.chen/qian_jiang/decoder_text_detection/src/generation' && python model_inference.py         --model llama3-7b         --dataset xsum         --n_samples 125         --batch_size 64         --cache_dir '/mnt/data/users/qian_jiang/models'         --data_dir '../../data/prompts'         --output_dir '../../results'         --exp_name llama3-7b_xsum_baseline         --do_sample --temperature 0.8 --repetition_penalty 1.0
+Started at: 17 سبت, 2025 +04 03:15:52 م
+Project root: /home/xiuying.chen/qian_jiang/decoder_text_detection
+Working directory: /home/xiuying.chen/qian_jiang/decoder_text_detection
+----------------------------------------
+Loading model: llama3-7b
+Loading from HuggingFace: meta-llama/Meta-Llama-3-8B-Instruct
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:09<00:29,  9.75s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:20<00:20, 10.26s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:27<00:08,  8.98s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:29<00:00,  6.28s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:29<00:00,  7.49s/it]
+Model loaded successfully on cuda
+Processing 125 samples from xsum
+Incremental saves every 100 samples to: ../../results/llama3-7b_xsum_baseline.json
+Using batch size: 64
+Using batch size: 64
+Generating texts (batches):   0%|          | 0/2 [00:00<?, ?it/s]Generating texts (batches):  50%|█████     | 1/2 [00:09<00:09,  9.68s/it]Generating texts (batches): 100%|██████████| 2/2 [00:17<00:00,  8.45s/it]Generating texts (batches): 100%|██████████| 2/2 [00:17<00:00,  8.63s/it]
+Results saved to ../../results/llama3-7b_xsum_baseline.json
+Generated 125 samples
+Average human text length: 166.2 words
+Average AI generated length: 166.2 words
+
+=== Output Post-processing Report ===
+Total samples processed: 125
+Samples that required cleaning: 125
+Clean rate: 100.00%
+
+Most common issues fixed:
+  - system_prompt_leaked: 125 samples (100.0%)
+  - model_rejection_detected: 6 samples (4.8%)
+  - output_too_short: 6 samples (4.8%)
+========================================

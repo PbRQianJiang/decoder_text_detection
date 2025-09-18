@@ -1,0 +1,23 @@
+Command: python src/generation/model_inference.py     --model llama3-7b     --dataset xsum     --n_samples 500     --cache_dir /mnt/data/users/qian_jiang/models     --data_dir data/prompts     --output_dir results     --exp_name llama3-7b_xsum_temp0.4     --do_sample --temperature 0.4 --repetition_penalty 1.0
+Started at: 17 سبت, 2025 +04 07:18:56 ص
+----------------------------------------
+2025-09-17 07:19:08.490740: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2025-09-17 07:19:08.499354: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1758079148.506707 1980016 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1758079148.508487 1980016 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1758079148.514311 1980016 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1758079148.514324 1980016 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1758079148.514327 1980016 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1758079148.514330 1980016 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2025-09-17 07:19:08.516006: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Loading model: llama3-7b
+Loading from HuggingFace: meta-llama/Meta-Llama-3-8B-Instruct
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.00it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.16s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:01,  1.30s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.09it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.02s/it]
+Model loaded successfully on cuda
+Processing 497 samples from xsum
+Incremental saves every 100 samples to: results/llama3-7b_xsum_temp0.4.json
+Using batch size: 8
+Using batch size: 8
+Generating texts (batches):   0%|          | 0/63 [00:00<?, ?it/s]Generating texts (batches):   2%|▏         | 1/63 [00:04<04:36,  4.46s/it]

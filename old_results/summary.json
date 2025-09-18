@@ -1,0 +1,139 @@
+{
+  "total_experiments": 7,
+  "models": {
+    "llama3-7b": [
+      "llama3-7b_xsum_temp0.5",
+      "llama3-7b_writing_baseline",
+      "llama3-7b_squad_baseline",
+      "llama3-7b_xsum_baseline",
+      "llama3-7b_wmt16_de_baseline"
+    ],
+    "mixtral-8x7b": [
+      "mixtral-8x7b_squad_baseline",
+      "mixtral-8x7b_xsum_baseline"
+    ]
+  },
+  "datasets": {
+    "xsum": [
+      "llama3-7b_xsum_temp0.5",
+      "llama3-7b_xsum_baseline",
+      "mixtral-8x7b_xsum_baseline"
+    ],
+    "writing": [
+      "llama3-7b_writing_baseline"
+    ],
+    "squad": [
+      "llama3-7b_squad_baseline",
+      "mixtral-8x7b_squad_baseline"
+    ],
+    "wmt16_de": [
+      "llama3-7b_wmt16_de_baseline"
+    ]
+  },
+  "generation_configs": {
+    "{\"do_sample\": true, \"num_beams\": 1, \"repetition_penalty\": 1.0, \"temperature\": 0.5}": [
+      "llama3-7b_xsum_temp0.5"
+    ],
+    "{\"do_sample\": true, \"num_beams\": 1, \"repetition_penalty\": 1.0, \"temperature\": 0.8}": [
+      "llama3-7b_writing_baseline",
+      "llama3-7b_squad_baseline",
+      "llama3-7b_xsum_baseline",
+      "mixtral-8x7b_squad_baseline",
+      "mixtral-8x7b_xsum_baseline",
+      "llama3-7b_wmt16_de_baseline"
+    ]
+  },
+  "statistics": {
+    "llama3-7b_xsum_temp0.5": {
+      "model": "llama3-7b",
+      "dataset": "xsum",
+      "n_samples": 497,
+      "avg_human_length": 172.00804828973844,
+      "avg_ai_length": 172.00804828973844,
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.5,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      }
+    },
+    "llama3-7b_writing_baseline": {
+      "model": "llama3-7b",
+      "dataset": "writing",
+      "n_samples": 120,
+      "avg_human_length": 149.025,
+      "avg_ai_length": 149.025,
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      }
+    },
+    "llama3-7b_squad_baseline": {
+      "model": "llama3-7b",
+      "dataset": "squad",
+      "n_samples": 493,
+      "avg_human_length": 118.83569979716025,
+      "avg_ai_length": 118.83569979716025,
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      }
+    },
+    "llama3-7b_xsum_baseline": {
+      "model": "llama3-7b",
+      "dataset": "xsum",
+      "n_samples": 497,
+      "avg_human_length": 172.57344064386317,
+      "avg_ai_length": 172.57344064386317,
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      }
+    },
+    "mixtral-8x7b_squad_baseline": {
+      "model": "mixtral-8x7b",
+      "dataset": "squad",
+      "n_samples": 125,
+      "avg_human_length": 115.4,
+      "avg_ai_length": 115.4,
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      }
+    },
+    "mixtral-8x7b_xsum_baseline": {
+      "model": "mixtral-8x7b",
+      "dataset": "xsum",
+      "n_samples": 125,
+      "avg_human_length": 154.576,
+      "avg_ai_length": 154.576,
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      }
+    },
+    "llama3-7b_wmt16_de_baseline": {
+      "model": "llama3-7b",
+      "dataset": "wmt16_de",
+      "n_samples": 125,
+      "avg_human_length": 20.864,
+      "avg_ai_length": 20.864,
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      }
+    }
+  }
+}

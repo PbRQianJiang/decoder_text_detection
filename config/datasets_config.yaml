@@ -1,0 +1,71 @@
+# 数据集配置文件
+
+datasets:
+  xsum:
+    name: "XSum"
+    type: "news"
+    huggingface_name: "xsum"
+    split: "test"
+    text_field: "document"
+    prompt_template:
+      system: "You are a News writer."
+      user: "Please write an article with about 150 words starting exactly with: {prefix}"
+    expected_length: 150
+    prefix_tokens: 30
+    
+  squad:
+    name: "SQuAD"
+    type: "technical"
+    huggingface_name: "squad"
+    split: "validation"
+    text_field: "context"
+    prompt_template:
+      system: "You are a Technical writer."
+      user: "Please write an article with about 150 words starting exactly with: {prefix}"
+    expected_length: 150
+    prefix_tokens: 30
+    
+  writing:
+    name: "WritingPrompts"
+    type: "fiction"
+    huggingface_name: "reddit_tifu"
+    split: "test"
+    text_field: "documents"
+    prompt_template:
+      system: "You are a Fiction writer."
+      user: "Please write an article with about 150 words starting exactly with: {prefix}"
+    expected_length: 150
+    prefix_tokens: 30
+    
+  wmt16_en:
+    name: "WMT16 English"
+    type: "translation"
+    huggingface_name: "wmt16"
+    config_name: "de-en"
+    split: "test"
+    language: "en"
+    prompt_template:
+      system: "You are an English writer."
+      user: "Please write an article with about 150 words starting exactly with: {prefix}"
+    expected_length: 150
+    prefix_tokens: 30
+    
+  wmt16_de:
+    name: "WMT16 German"
+    type: "translation"
+    huggingface_name: "wmt16"
+    config_name: "de-en"
+    split: "test"
+    language: "de"
+    prompt_template:
+      system: "Du bist ein deutscher Schriftsteller."
+      user: "Bitte schreibe einen Artikel mit etwa 150 Wörtern, der genau so beginnt: {prefix}"
+    expected_length: 150
+    prefix_tokens: 30
+
+# 数据处理参数
+data_processing:
+  n_samples_per_dataset: 500
+  min_text_length: 100
+  max_text_length: 512
+  random_seed: 42

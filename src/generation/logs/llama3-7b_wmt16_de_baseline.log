@@ -1,0 +1,12 @@
+Command: cd src/generation && python model_inference.py         --model llama3-7b         --dataset wmt16_de         --n_samples 120         --cache_dir /mnt/data/users/qian_jiang/models         --data_dir ../../data/prompts         --output_dir ../../results         --exp_name llama3-7b_wmt16_de_baseline         --do_sample --temperature 0.8 --repetition_penalty 1.0
+Started at: 16 سبت, 2025 +04 05:10:36 م
+----------------------------------------
+/home/xiuying.chen/qian_jiang/decoder_text_detection/scripts/run_experiments.sh: line 70: cd: src/generation: No such file or directory
+----------------------------------------
+Finished at: 16 سبت, 2025 +04 05:31:53 م
+Exit status: 0
+SUCCESS: Experiment completed successfully
+----------------------------------------
+Finished at: 17 سبت, 2025 +04 07:03:47 ص
+Exit status: 0
+SUCCESS: Experiment completed successfully

@@ -1,0 +1,20 @@
+17 سبت, 2025 +04 10:53:24 ص: SUCCESS: mixtral-8x7b_writing_baseline - Total successful: 7
+17 سبت, 2025 +04 10:53:24 ص: [Baseline 7/12] Finished: mixtral-8x7b_writing_baseline
+17 سبت, 2025 +04 10:53:24 ص: [Baseline 8/12] About to run: mixtral-8x7b_wmt16_de_baseline
+17 سبت, 2025 +04 10:53:24 ص: [Baseline 8/12] Executing: mixtral-8x7b_wmt16_de_baseline
+17 سبت, 2025 +04 10:53:24 ص: [Baseline 8/12] Finished: mixtral-8x7b_wmt16_de_baseline
+17 سبت, 2025 +04 10:53:24 ص: Completed baseline experiments for model: mixtral-8x7b
+17 سبت, 2025 +04 10:53:24 ص: Starting baseline experiments for model: qwen3-8b
+17 سبت, 2025 +04 10:53:24 ص: [Baseline 9/12] About to run: qwen3-8b_xsum_baseline
+17 سبت, 2025 +04 10:53:24 ص: [Baseline 9/12] Executing: qwen3-8b_xsum_baseline
+17 سبت, 2025 +04 10:53:24 ص: [Baseline 9/12] Finished: qwen3-8b_xsum_baseline
+17 سبت, 2025 +04 10:53:24 ص: [Baseline 10/12] About to run: qwen3-8b_squad_baseline
+17 سبت, 2025 +04 10:53:24 ص: [Baseline 10/12] Executing: qwen3-8b_squad_baseline
+17 سبت, 2025 +04 10:53:24 ص: [Baseline 10/12] Finished: qwen3-8b_squad_baseline
+17 سبت, 2025 +04 10:53:24 ص: [Baseline 11/12] About to run: qwen3-8b_writing_baseline
+17 سبت, 2025 +04 10:53:24 ص: [Baseline 11/12] Executing: qwen3-8b_writing_baseline
+17 سبت, 2025 +04 10:53:24 ص: [Baseline 11/12] Finished: qwen3-8b_writing_baseline
+17 سبت, 2025 +04 10:53:24 ص: [Baseline 12/12] About to run: qwen3-8b_wmt16_de_baseline
+17 سبت, 2025 +04 10:53:24 ص: [Baseline 12/12] Executing: qwen3-8b_wmt16_de_baseline
+17 سبت, 2025 +04 10:53:24 ص: [Baseline 12/12] Finished: qwen3-8b_wmt16_de_baseline
+17 سبت, 2025 +04 10:53:24 ص: Completed baseline experiments for model: qwen3-8b

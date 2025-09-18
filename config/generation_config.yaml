@@ -1,0 +1,51 @@
+# 生成参数配置文件
+
+# Baseline配置
+baseline:
+  do_sample: true
+  temperature: 0.8
+  repetition_penalty: 1.0
+  max_new_tokens: 150
+  min_length: 50
+
+# 温度实验配置
+temperature_experiments:
+  values: [0.4, 0.8, 1.0, 1.2, 1.6]
+  base_config:
+    do_sample: true
+    repetition_penalty: 1.0
+
+# 重复惩罚实验配置  
+repetition_penalty_experiments:
+  values: [0.4, 0.8, 1.0, 1.2, 1.6]
+  base_config:
+    do_sample: true
+    temperature: 0.8
+
+# Beam Search实验配置
+beam_search_experiments:
+  beam_sizes: [1, 3, 5, 7]
+  base_config:
+    do_sample: false
+    repetition_penalty: 1.0
+
+# 贪心解码配置
+greedy:
+  do_sample: false
+  repetition_penalty: 1.0
+
+# Top-p采样配置
+top_p_experiments:
+  values: [0.7]  # 0.96和0.9跳过
+  base_config:
+    do_sample: true
+    temperature: 0.8
+    repetition_penalty: 1.0
+
+# Top-k采样配置
+top_k_experiments:
+  values: [20]  # 40和30跳过
+  base_config:
+    do_sample: true
+    temperature: 0.8
+    repetition_penalty: 1.0

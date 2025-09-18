@@ -1,0 +1,8 @@
+Experiment,Model,Dataset,Samples,Avg_Human_Length,Avg_AI_Length,Temperature,Top_p,Top_k,Beam_Size,Rep_Penalty,Sampling
+llama3-7b_xsum_temp0.5,llama3-7b,xsum,497,172.0,172.0,0.5,N/A,N/A,1,1.0,True
+llama3-7b_writing_baseline,llama3-7b,writing,120,149.0,149.0,0.8,N/A,N/A,1,1.0,True
+llama3-7b_squad_baseline,llama3-7b,squad,493,118.8,118.8,0.8,N/A,N/A,1,1.0,True
+llama3-7b_xsum_baseline,llama3-7b,xsum,497,172.6,172.6,0.8,N/A,N/A,1,1.0,True
+mixtral-8x7b_squad_baseline,mixtral-8x7b,squad,125,115.4,115.4,0.8,N/A,N/A,1,1.0,True
+mixtral-8x7b_xsum_baseline,mixtral-8x7b,xsum,125,154.6,154.6,0.8,N/A,N/A,1,1.0,True
+llama3-7b_wmt16_de_baseline,llama3-7b,wmt16_de,125,20.9,20.9,0.8,N/A,N/A,1,1.0,True

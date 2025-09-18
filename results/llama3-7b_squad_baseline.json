@@ -1,0 +1,28 @@
+{
+  "model": "llama3-7b",
+  "dataset": "squad",
+  "generation_config": {
+    "do_sample": true,
+    "temperature": 0.8,
+    "num_beams": 1,
+    "repetition_penalty": 1.0
+  },
+  "n_samples": 1,
+  "results": [
+    {
+      "dataset": "squad",
+      "prefix": "\"The word ‘empire’ comes from the Latin word imperium; for which the closest modern English equivalent would perhaps be ‘sovereignty’, or simply ‘rule’\". The greatest distinction of an empire is",
+      "human_text": "\"The word ‘empire’ comes from the Latin word imperium; for which the closest modern English equivalent would perhaps be ‘sovereignty’, or simply ‘rule’\". The greatest distinction of an empire is through the amount of land that a nation has conquered and expanded. Political power grew from conquering land, however cultural and economic aspects flourished through sea and trade routes. A distinction about empires is \"that although political empires were built mostly by expansion overland, economic and cultural influences spread at least as much by sea\". Some of the main aspects of trade that went overseas consisted of animals and plant products. European empires in Asia and Africa \"have come to be seen as the classic forms of imperialism: and indeed most books on the subject confine themselves to the European seaborne empires\". European expansion caused the world to be divided by how developed and developing nation are portrayed through",
+      "ai_generated": "\"The word ‘empire’ comes from the Latin word imperium; for which the closest modern English equivalent would perhaps be ‘sovereignty’, or simply ‘rule’\". The greatest distinction of an empire is the control it exercises over other nations, territories, or people, which is often accompanied by a complex system of governance, administration, and institutions. The concept of empire has been a cornerstone of human history, with numerous empires rising and falling throughout the ages. The idea of empire has also been associated with various forms of colonialism, imperialism, and the exploitation of resources, as well as with the spread of culture, ideas, and technologies across the globe. In this article, we will explore the concept of empire, its history, and its significance in the modern world.... Expand abstract \"The word ‘empire’ comes from the Latin word imperium; for which the closest modern English equivalent would perhaps be ‘sovereignty’, or simply",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.8,
+        "num_beams": 1,
+        "repetition_penalty": 1.0
+      },
+      "model": "llama3-7b"
+    }
+  ],
+  "status": "completed",
+  "last_updated": "2025-09-17 17:44:27.645728"
+}

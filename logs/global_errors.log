@@ -1,0 +1,73 @@
+17 سبت, 2025 +04 05:44:02 م: Starting experiment batch...
+----------------------------------------
+17 سبت, 2025 +04 05:44:02 م: Testing environment before starting experiments...
+Testing basic environment:
+Environment test completed successfully
+17 سبت, 2025 +04 05:44:04 م: Starting baseline experiments for model: llama3-7b
+17 سبت, 2025 +04 05:44:04 م: [Baseline 1/12] About to run: llama3-7b_xsum_baseline
+17 سبت, 2025 +04 05:44:04 م: [Baseline 1/12] Executing: llama3-7b_xsum_baseline
+17 سبت, 2025 +04 05:44:04 م: Pre-execution system status:
+  GPU Memory: 14, 49140
+  Disk Space: 156G available
+  RAM Used: 5.6Gi/125Gi
+17 سبت, 2025 +04 05:44:04 م: Starting actual execution of: llama3-7b_xsum_baseline
+17 سبت, 2025 +04 05:44:04 م: Command: cd '/home/xiuying.chen/qian_jiang/decoder_text_detection/src/generation' && python model_inference.py         --model llama3-7b         --dataset xsum         --n_samples 125         --batch_size 64         --cache_dir '/mnt/data/users/qian_jiang/models'         --data_dir '../../data/prompts'         --output_dir '../../results'         --exp_name llama3-7b_xsum_baseline         --do_sample --temperature 0.8 --repetition_penalty 1.0
+17 سبت, 2025 +04 05:44:16 م: Command finished with exit status: 0
+17 سبت, 2025 +04 05:44:16 م: SUCCESS - Exit status 0: Command completed successfully
+17 سبت, 2025 +04 05:44:16 م: SUCCESS: llama3-7b_xsum_baseline - Total successful: 1
+17 سبت, 2025 +04 05:44:16 م: [Baseline 1/12] ✅ SUCCESS: llama3-7b_xsum_baseline
+17 سبت, 2025 +04 05:44:16 م: [Baseline 1/12] Finished: llama3-7b_xsum_baseline
+17 سبت, 2025 +04 05:44:16 م: [Baseline 2/12] About to run: llama3-7b_squad_baseline
+17 سبت, 2025 +04 05:44:16 م: [Baseline 2/12] Executing: llama3-7b_squad_baseline
+17 سبت, 2025 +04 05:44:16 م: Pre-execution system status:
+  GPU Memory: 14, 49140
+  Disk Space: 156G available
+  RAM Used: 5.9Gi/125Gi
+17 سبت, 2025 +04 05:44:16 م: Starting actual execution of: llama3-7b_squad_baseline
+17 سبت, 2025 +04 05:44:16 م: Command: cd '/home/xiuying.chen/qian_jiang/decoder_text_detection/src/generation' && python model_inference.py         --model llama3-7b         --dataset squad         --n_samples 125         --batch_size 64         --cache_dir '/mnt/data/users/qian_jiang/models'         --data_dir '../../data/prompts'         --output_dir '../../results'         --exp_name llama3-7b_squad_baseline         --do_sample --temperature 0.8 --repetition_penalty 1.0
+17 سبت, 2025 +04 05:44:28 م: Command finished with exit status: 0
+17 سبت, 2025 +04 05:44:28 م: SUCCESS - Exit status 0: Command completed successfully
+17 سبت, 2025 +04 05:44:28 م: SUCCESS: llama3-7b_squad_baseline - Total successful: 2
+17 سبت, 2025 +04 05:44:28 م: [Baseline 2/12] ✅ SUCCESS: llama3-7b_squad_baseline
+17 سبت, 2025 +04 05:44:28 م: [Baseline 2/12] Finished: llama3-7b_squad_baseline
+17 سبت, 2025 +04 05:44:28 م: [Baseline 3/12] About to run: llama3-7b_writing_baseline
+17 سبت, 2025 +04 05:44:28 م: [Baseline 3/12] Executing: llama3-7b_writing_baseline
+17 سبت, 2025 +04 05:44:28 م: Pre-execution system status:
+  GPU Memory: 14, 49140
+  Disk Space: 156G available
+  RAM Used: 6.4Gi/125Gi
+17 سبت, 2025 +04 05:44:28 م: Starting actual execution of: llama3-7b_writing_baseline
+17 سبت, 2025 +04 05:44:28 م: Command: cd '/home/xiuying.chen/qian_jiang/decoder_text_detection/src/generation' && python model_inference.py         --model llama3-7b         --dataset writing         --n_samples 125         --batch_size 64         --cache_dir '/mnt/data/users/qian_jiang/models'         --data_dir '../../data/prompts'         --output_dir '../../results'         --exp_name llama3-7b_writing_baseline         --do_sample --temperature 0.8 --repetition_penalty 1.0
+17 سبت, 2025 +04 05:45:19 م: Command finished with exit status: 0
+17 سبت, 2025 +04 05:45:19 م: SUCCESS - Exit status 0: Command completed successfully
+17 سبت, 2025 +04 05:45:19 م: SUCCESS: llama3-7b_writing_baseline - Total successful: 3
+17 سبت, 2025 +04 05:45:19 م: [Baseline 3/12] ✅ SUCCESS: llama3-7b_writing_baseline
+17 سبت, 2025 +04 05:45:19 م: [Baseline 3/12] Finished: llama3-7b_writing_baseline
+17 سبت, 2025 +04 05:45:19 م: [Baseline 4/12] About to run: llama3-7b_wmt16_de_baseline
+17 سبت, 2025 +04 05:45:19 م: [Baseline 4/12] Executing: llama3-7b_wmt16_de_baseline
+17 سبت, 2025 +04 05:45:19 م: Pre-execution system status:
+  GPU Memory: 14, 49140
+  Disk Space: 155G available
+  RAM Used: 5.7Gi/125Gi
+17 سبت, 2025 +04 05:45:19 م: Starting actual execution of: llama3-7b_wmt16_de_baseline
+17 سبت, 2025 +04 05:45:19 م: Command: cd '/home/xiuying.chen/qian_jiang/decoder_text_detection/src/generation' && python model_inference.py         --model llama3-7b         --dataset wmt16_de         --n_samples 125         --batch_size 64         --cache_dir '/mnt/data/users/qian_jiang/models'         --data_dir '../../data/prompts'         --output_dir '../../results'         --exp_name llama3-7b_wmt16_de_baseline         --do_sample --temperature 0.8 --repetition_penalty 1.0
+17 سبت, 2025 +04 05:45:27 م: Command finished with exit status: 0
+17 سبت, 2025 +04 05:45:27 م: SUCCESS - Exit status 0: Command completed successfully
+17 سبت, 2025 +04 05:45:27 م: SUCCESS: llama3-7b_wmt16_de_baseline - Total successful: 4
+17 سبت, 2025 +04 05:45:27 م: [Baseline 4/12] ✅ SUCCESS: llama3-7b_wmt16_de_baseline
+17 سبت, 2025 +04 05:45:27 م: [Baseline 4/12] Finished: llama3-7b_wmt16_de_baseline
+17 سبت, 2025 +04 05:45:27 م: Completed baseline experiments for model: llama3-7b
+17 سبت, 2025 +04 05:45:27 م: Starting baseline experiments for model: mixtral-8x7b
+17 سبت, 2025 +04 05:45:27 م: [Baseline 5/12] About to run: mixtral-8x7b_xsum_baseline
+17 سبت, 2025 +04 05:45:27 م: [Baseline 5/12] Executing: mixtral-8x7b_xsum_baseline
+17 سبت, 2025 +04 05:45:27 م: Pre-execution system status:
+  GPU Memory: 14, 49140
+  Disk Space: 155G available
+  RAM Used: 5.9Gi/125Gi
+17 سبت, 2025 +04 05:45:27 م: Starting actual execution of: mixtral-8x7b_xsum_baseline
+17 سبت, 2025 +04 05:45:27 م: Command: cd '/home/xiuying.chen/qian_jiang/decoder_text_detection/src/generation' && python model_inference.py         --model mixtral-8x7b         --dataset xsum         --n_samples 125         --batch_size 32         --cache_dir '/mnt/data/users/qian_jiang/models'         --data_dir '../../data/prompts'         --output_dir '../../results'         --exp_name mixtral-8x7b_xsum_baseline         --do_sample --temperature 0.8 --repetition_penalty 1.0
+17 سبت, 2025 +04 05:46:15 م: Script interrupted! Saving current state...
+17 سبت, 2025 +04 05:46:15 م: Completed experiments: 4
+17 سبت, 2025 +04 05:46:15 م: Failed experiments: 
+17 سبت, 2025 +04 05:46:15 م: Current working directory: /home/xiuying.chen/qian_jiang/decoder_text_detection
+17 سبت, 2025 +04 05:46:15 م: Script was interrupted, but completed experiments are preserved

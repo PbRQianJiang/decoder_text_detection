@@ -1,0 +1,26 @@
+Command: cd '/home/xiuying.chen/qian_jiang/decoder_text_detection/src/generation' && python model_inference.py         --model llama3-7b         --dataset squad         --n_samples 125         --batch_size 64         --cache_dir '/mnt/data/users/qian_jiang/models'         --data_dir '../../data/prompts'         --output_dir '../../results'         --exp_name llama3-7b_squad_baseline         --do_sample --temperature 0.8 --repetition_penalty 1.0
+Started at: 17 سبت, 2025 +04 05:44:16 م
+Project root: /home/xiuying.chen/qian_jiang/decoder_text_detection
+Working directory: /home/xiuying.chen/qian_jiang/decoder_text_detection
+----------------------------------------
+Prompt file not found: ../../data/prompts/squad_prompts.json
+Generating prompts...
+Loading SQuAD dataset...
+Loading cached SQuAD prompts from /mnt/data/users/qian_jiang/cache/squad_prompts.json
+Loading model: llama3-7b
+Loading from HuggingFace: meta-llama/Meta-Llama-3-8B-Instruct
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:03,  1.13s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.30s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:04<00:01,  1.43s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.02s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.13s/it]
+Model loaded successfully on cuda
+Processing 1 samples from squad
+Incremental saves every 100 samples to: ../../results/llama3-7b_squad_baseline.json
+Using batch size: 64
+Using batch size: 64
+Generating texts (batches):   0%|          | 0/1 [00:00<?, ?it/s]Generating texts (batches): 100%|██████████| 1/1 [00:03<00:00,  3.79s/it]Generating texts (batches): 100%|██████████| 1/1 [00:03<00:00,  3.79s/it]
+Results saved to ../../results/llama3-7b_squad_baseline.json
+Generated 1 samples
+Average human text length: 149.0 words
+Average AI generated length: 149.0 words
+----------------------------------------
+Finished at: 17 سبت, 2025 +04 05:44:28 م
+Exit status: 0
+SUCCESS: Experiment completed successfully

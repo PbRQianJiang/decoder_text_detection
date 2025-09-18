@@ -1,0 +1,14 @@
+{
+  "model": "llama3-7b",
+  "dataset": "wmt16_de",
+  "generation_config": {
+    "do_sample": true,
+    "temperature": 0.8,
+    "num_beams": 1,
+    "repetition_penalty": 1.0
+  },
+  "n_samples": 0,
+  "results": [],
+  "status": "completed",
+  "last_updated": "2025-09-17 17:45:27.168685"
+}

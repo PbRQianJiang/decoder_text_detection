@@ -1,0 +1,29 @@
+Command: cd '/home/xiuying.chen/qian_jiang/decoder_text_detection/src/generation' && python model_inference.py         --model qwen3-8b         --dataset squad         --n_samples 125         --batch_size 48         --cache_dir '/mnt/data/users/qian_jiang/models'         --data_dir '../../data/prompts'         --output_dir '../../results'         --exp_name qwen3-8b_squad_baseline         --do_sample --temperature 0.8 --repetition_penalty 1.0
+Started at: 17 سبت, 2025 +04 11:04:40 ص
+Project root: /home/xiuying.chen/qian_jiang/decoder_text_detection
+Working directory: /home/xiuying.chen/qian_jiang/decoder_text_detection
+----------------------------------------
+2025-09-17 11:04:44.006001: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2025-09-17 11:04:44.015545: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1758092684.025516 2071548 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1758092684.027852 2071548 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1758092684.034319 2071548 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1758092684.034333 2071548 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1758092684.034337 2071548 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1758092684.034340 2071548 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2025-09-17 11:04:44.036155: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Loading model: qwen3-8b
+Loading from HuggingFace: Qwen/Qwen3-8B
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.15it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.08it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:03<00:02,  1.05s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:04<00:01,  1.03s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:04<00:00,  1.27it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:04<00:00,  1.14it/s]
+Model loaded successfully on cuda
+Processing 125 samples from squad
+Incremental saves every 100 samples to: ../../results/qwen3-8b_squad_baseline.json
+Using batch size: 48
+Using batch size: 48
+Generating texts (batches):   0%|          | 0/3 [00:00<?, ?it/s]Generating texts (batches):  33%|███▎      | 1/3 [00:08<00:17,  8.55s/it]Generating texts (batches):  67%|██████▋   | 2/3 [00:16<00:08,  8.02s/it]Generating texts (batches): 100%|██████████| 3/3 [00:22<00:00,  7.11s/it]Generating texts (batches): 100%|██████████| 3/3 [00:22<00:00,  7.41s/it]
+Results saved to ../../results/qwen3-8b_squad_baseline.json
+Generated 125 samples
+Average human text length: 121.2 words
+Average AI generated length: 121.2 words

@@ -1,0 +1,14 @@
+torch>=2.0.0
+transformers>=4.35.0
+datasets>=2.14.0
+accelerate>=0.24.0
+sentencepiece
+protobuf
+tqdm
+pandas
+numpy
+scipy
+huggingface-hub
+bitsandbytes  # 用于模型量化
+einops  # 某些模型可能需要
+safetensors  # 用于更快的模型加载
